@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 09: Production Deployment** · Lesson 9.2
+
 # Lesson 9.2: Verifying Deployed Applications and Basic Maintenance
+
+![Phase 09](https://img.shields.io/badge/Phase%2009-Production%20Deployment-0D9488?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%203%20%C2%B7%20Verify%20%26%20Ship-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -10,9 +30,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-Deployment is not the finish line—it is the moment real users meet your software. Subtle problems often only appear in production: an image fails to load, a mobile layout overflows, a signup email gets blocked, or a database query runs slowly.
-
-Knowing how to verify a live app calmly and maintain it in small safe steps keeps your product reliable long after launch day.
+> [!IMPORTANT]
+> Deployment is not the finish line—it is the moment real users meet your software. Subtle problems often only appear in production: an image fails to load, a mobile layout overflows, a signup email gets blocked, or a database query runs slowly.
+>
+> Knowing how to verify a live app calmly and maintain it in small safe steps keeps your product reliable long after launch day.
 
 ---
 
@@ -81,8 +102,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI provides a clean, actionable smoke test covering incognito testing, persistence after refresh, mobile testing, error checking, and a simple rollback strategy (e.g., redeploying the previous working commit in your host dashboard).
-- **Warning sign:** The AI proposes setting up 5 paid enterprise observability platforms for a tiny MVP, or suggests SSHing into production to manually edit files live. Always make code fixes locally through Git so your repository stays the single source of truth.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI provides a clean, actionable smoke test covering incognito testing, persistence after refresh, mobile testing, error checking, and a simple rollback strategy (e.g., redeploying the previous working commit in your host dashboard). | The AI proposes setting up 5 paid enterprise observability platforms for a tiny MVP, or suggests SSHing into production to manually edit files live. Always make code fixes locally through Git so your repository stays the single source of truth. |
 
 ---
 
@@ -116,5 +138,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 9.1 Production Environments, Databases, and Deploying](./01-production-environments-and-deploying.md) | [Curriculum Index](../README.md) | [Next: Practical Projects →](../../practical-projects/README.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 9.1 Production Environments, Databases, and Deploying](./01-production-environments-and-deploying.md) | [Curriculum Index](../README.md) | [Next: Practical Projects →](../../practical-projects/README.md) |

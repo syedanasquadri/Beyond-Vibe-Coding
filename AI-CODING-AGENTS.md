@@ -1,4 +1,14 @@
+[Handbook Home](./README.md) · [Start Here](./START-HERE.md) · **AI Agents** · [Curriculum](./curriculum/README.md) · [Prompts](./prompts/README.md) · [Templates](./templates/README.md) · [Projects](./practical-projects/README.md) · [Glossary](./GLOSSARY.md)
+
+---
+
 # Choosing and Using AI Coding Agents (Without Vendor Lock-In)
+
+![Vendor Neutral](https://img.shields.io/badge/Tooling-Vendor%20Neutral-0D9488?style=flat-square) ![Portable](https://img.shields.io/badge/Context-Markdown%20Docs-7C3AED?style=flat-square)
+
+<div align="center">
+  <img src="./assets/ai-collaboration-loop.png" alt="How You and Your AI Coding Agent Work Together" width="100%" />
+</div>
 
 AI coding tools evolve rapidly. New models, editors, and terminal agents appear every few months. If you tie your entire workflow to one specific company's button clicks or proprietary format, you get stuck whenever pricing changes, limits hit, or a better tool arrives.
 

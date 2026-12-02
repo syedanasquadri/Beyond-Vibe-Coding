@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 07: Debugging & Quality** · Lesson 7.1
+
 # Lesson 7.1: Errors, Logs, Reproduction, and Root-Cause Debugging
+
+![Phase 07](https://img.shields.io/badge/Phase%2007-Debugging%20%26%20Quality-0D9488?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%203%20%C2%B7%20Verify%20%26%20Ship-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -13,9 +33,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-When something breaks, beginners often paste *"It doesn't work, fix it"* into an AI agent. Without knowing how to reproduce the bug or read logs, the AI starts guessing wildly—adding `try/catch` blocks that hide errors, changing random files, or breaking working features while trying to fix the symptom.
-
-Systematic debugging saves hours and turns scary red error messages into helpful clues.
+> [!IMPORTANT]
+> When something breaks, beginners often paste *"It doesn't work, fix it"* into an AI agent. Without knowing how to reproduce the bug or read logs, the AI starts guessing wildly—adding `try/catch` blocks that hide errors, changing random files, or breaking working features while trying to fix the symptom.
+>
+> Systematic debugging saves hours and turns scary red error messages into helpful clues.
 
 ---
 
@@ -99,8 +120,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI traces the data flow from your click -> API call -> backend line number, explains the exact mismatch (e.g., wrong field name `habitTitle` vs. `title`), and proposes a 2-line fix plus a test check.
-- **Warning sign:** The AI guesses blindly without reading the file (*"Try reinstalling node_modules"* or *"Let's rewrite the whole component"*), OR hides the error with `try { ... } catch (e) {}`. Always reject band-aids that hide real failures.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI traces the data flow from your click -> API call -> backend line number, explains the exact mismatch (e.g., wrong field name `habitTitle` vs. `title`), and proposes a 2-line fix plus a test check. | The AI guesses blindly without reading the file (*"Try reinstalling node_modules"* or *"Let's rewrite the whole component"*), OR hides the error with `try { ... } catch (e) {}`. Always reject band-aids that hide real failures. |
 
 ---
 
@@ -129,5 +151,13 @@ Pick a small test bug (or intentionally break one label/endpoint locally on a te
 
 ---
 
-**Navigation:** [← Previous: 6.2 Building One Feature at a Time and Reviewing Generated Code](../06-ai-assisted-implementation/02-vertical-slices-and-code-review.md) | [Curriculum Index](../README.md) | [Next: 7.2 Code Reviews, Testing (Unit, Integration, E2E), and Security Basics →](./02-testing-code-review-and-security-basics.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 6.2 Building One Feature at a Time and Reviewing Generated Code](../06-ai-assisted-implementation/02-vertical-slices-and-code-review.md) | [Curriculum Index](../README.md) | [Next: 7.2 Code Reviews, Testing (Unit, Integration, E2E), and Security Basics →](./02-testing-code-review-and-security-basics.md) |

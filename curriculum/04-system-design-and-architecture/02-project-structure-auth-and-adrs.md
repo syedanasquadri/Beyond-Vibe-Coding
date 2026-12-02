@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 04: System Architecture** · Lesson 4.2
+
 # Lesson 4.2: Project Structure, Auth Basics, and Technical Decisions
+
+![Phase 04](https://img.shields.io/badge/Phase%2004-System%20Architecture-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -11,9 +31,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-Without an agreed folder structure, an AI agent scatters files wherever it feels like in each prompt—putting helper functions inside UI pages, mixing database queries with button styles, and creating duplicate files.
-
-Similarly, if you don't document *why* you chose SQLite instead of Postgres, or *how* user permissions work, a fresh AI session two weeks later may try to rewrite half your architecture without asking. Writing a short Architecture Doc prevents that chaos.
+> [!IMPORTANT]
+> Without an agreed folder structure, an AI agent scatters files wherever it feels like in each prompt—putting helper functions inside UI pages, mixing database queries with button styles, and creating duplicate files.
+>
+> Similarly, if you don't document *why* you chose SQLite instead of Postgres, or *how* user permissions work, a fresh AI session two weeks later may try to rewrite half your architecture without asking. Writing a short Architecture Doc prevents that chaos.
 
 ---
 
@@ -31,6 +52,7 @@ People constantly mix these two up, but they are distinct:
 - **Authentication ("Who are you?"):** Checking your ID or ticket at the front door. In apps: logging in with email/password or OAuth.
 - **Authorization ("What are you allowed to touch?"):** Checking whether your ticket grants access to general seating or backstage. In apps: verifying on the **backend** that User A can only edit or delete *User A's* bookmarks—never User B's!
 
+> [!CAUTION]
 > **Mandatory Rule:** Never rely on hiding a button in the frontend as your security check. An attacker can send requests directly to your backend API. Authorization MUST be enforced on the backend.
 
 ### Documenting Technical Decisions (ADRs)
@@ -109,8 +131,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI creates a straightforward folder layout, clearly defines each data entity, and states explicitly that ownership checks happen on the server before returning or modifying data.
-- **Warning sign:** The AI invents 15 nested folders (`repositories/factories/interfaces/adapters`) or suggests building your own custom JWT/password hashing helpers instead of using standard, audited auth mechanisms. Simplify the structure and insist on proven libraries.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI creates a straightforward folder layout, clearly defines each data entity, and states explicitly that ownership checks happen on the server before returning or modifying data. | The AI invents 15 nested folders (`repositories/factories/interfaces/adapters`) or suggests building your own custom JWT/password hashing helpers instead of using standard, audited auth mechanisms. Simplify the structure and insist on proven libraries. |
 
 ---
 
@@ -138,5 +161,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 4.1 How Apps Work and Selecting a Tech Stack](./01-how-apps-work-and-tech-stack.md) | [Curriculum Index](../README.md) | [Next: 5.1 Development Environment, Terminal, Packages, and Env Variables →](../05-project-setup/01-dev-environment-terminal-and-packages.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 4.1 How Apps Work and Selecting a Tech Stack](./01-how-apps-work-and-tech-stack.md) | [Curriculum Index](../README.md) | [Next: 5.1 Development Environment, Terminal, Packages, and Env Variables →](../05-project-setup/01-dev-environment-terminal-and-packages.md) |

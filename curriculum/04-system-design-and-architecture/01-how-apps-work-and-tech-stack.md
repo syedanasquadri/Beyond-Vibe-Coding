@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 04: System Architecture** · Lesson 4.1
+
 # Lesson 4.1: How Apps Work and Selecting a Tech Stack
+
+![Phase 04](https://img.shields.io/badge/Phase%2004-System%20Architecture-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -11,9 +31,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-If you ask an AI agent to choose a tech stack without guidance, it often recommends complex enterprise architectures meant for companies with 50 engineers (separate microservices, message queues, heavy cloud infrastructure). That unnecessary complexity makes setup painful, debugging confusing, and deployment expensive.
-
-Understanding how the pieces fit together empowers you to pick the **simplest reliable stack** that solves your problem.
+> [!IMPORTANT]
+> If you ask an AI agent to choose a tech stack without guidance, it often recommends complex enterprise architectures meant for companies with 50 engineers (separate microservices, message queues, heavy cloud infrastructure). That unnecessary complexity makes setup painful, debugging confusing, and deployment expensive.
+>
+> Understanding how the pieces fit together empowers you to pick the **simplest reliable stack** that solves your problem.
 
 ---
 
@@ -97,8 +118,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI explains *why* a unified full-stack framework or simple frontend+API fits your exact needs, warns you if you need a backend to protect secret keys, and avoids buzzwords.
-- **Warning sign:** The AI proposes 6 different cloud services, message brokers, or GraphQL + microservices for a 3-screen CRUD app. Push back: *"Too complex for an MVP. Give me a single-app or two-part setup with minimal moving pieces."*
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI explains *why* a unified full-stack framework or simple frontend+API fits your exact needs, warns you if you need a backend to protect secret keys, and avoids buzzwords. | The AI proposes 6 different cloud services, message brokers, or GraphQL + microservices for a 3-screen CRUD app. Push back: *"Too complex for an MVP. Give me a single-app or two-part setup with minimal moving pieces."* |
 
 ---
 
@@ -129,5 +151,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 3.2 Design Direction, AI Design Tools, and Avoiding Generic UI](../03-ui-ux-and-design/02-design-direction-and-ai-design.md) | [Curriculum Index](../README.md) | [Next: 4.2 Project Structure, Auth Basics, and Technical Decisions →](./02-project-structure-auth-and-adrs.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 3.2 Design Direction, AI Design Tools, and Avoiding Generic UI](../03-ui-ux-and-design/02-design-direction-and-ai-design.md) | [Curriculum Index](../README.md) | [Next: 4.2 Project Structure, Auth Basics, and Technical Decisions →](./02-project-structure-auth-and-adrs.md) |

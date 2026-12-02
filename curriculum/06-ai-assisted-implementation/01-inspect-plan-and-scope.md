@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 06: AI Implementation** · Lesson 6.1
+
 # Lesson 6.1: Communicating with Coding Agents: Inspect, Plan, and Scope
+
+![Phase 06](https://img.shields.io/badge/Phase%2006-AI%20Implementation-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -12,9 +32,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-This is the moment where most beginners accidentally ruin their projects. They open an AI coding agent and type: *"Add login and let users save habits and also make it look nice."*
-
-Without inspecting your existing files, without agreeing on a plan, and without boundaries, the agent guesses file names, overwrites working code, invents duplicate helpers, and changes architecture you already settled in Phase 4. When you require **Inspect -> Plan -> Scope -> Implement**, you stay in complete control.
+> [!IMPORTANT]
+> This is the moment where most beginners accidentally ruin their projects. They open an AI coding agent and type: *"Add login and let users save habits and also make it look nice."*
+>
+> Without inspecting your existing files, without agreeing on a plan, and without boundaries, the agent guesses file names, overwrites working code, invents duplicate helpers, and changes architecture you already settled in Phase 4. When you require **Inspect -> Plan -> Scope -> Implement**, you stay in complete control.
 
 ---
 
@@ -95,8 +116,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The agent reads your actual files (you see tool calls or references to real file paths in your repo), summarizes how your project is currently structured, and gives a tight 4–6 bullet plan without touching code yet.
-- **Warning sign:** The agent ignores your "do not edit yet" boundary and starts rewriting files immediately, OR guesses file paths without reading the directory. Stop it, revert any unwanted edits with Git, and restate: *"Inspect existing files first and propose a plan only."*
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The agent reads your actual files (you see tool calls or references to real file paths in your repo), summarizes how your project is currently structured, and gives a tight 4–6 bullet plan without touching code yet. | The agent ignores your "do not edit yet" boundary and starts rewriting files immediately, OR guesses file paths without reading the directory. Stop it, revert any unwanted edits with Git, and restate: *"Inspect existing files first and propose a plan only."* |
 
 ---
 
@@ -125,5 +147,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 5.3 Setting Up Your Database (SQLite, PostgreSQL, Schemas & Migrations)](../05-project-setup/03-setting-up-your-database.md) | [Curriculum Index](../README.md) | [Next: 6.2 Building One Feature at a Time and Reviewing Generated Code →](./02-vertical-slices-and-code-review.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 5.3 Setting Up Your Database (SQLite, PostgreSQL, Schemas & Migrations)](../05-project-setup/03-setting-up-your-database.md) | [Curriculum Index](../README.md) | [Next: 6.2 Building One Feature at a Time and Reviewing Generated Code →](./02-vertical-slices-and-code-review.md) |

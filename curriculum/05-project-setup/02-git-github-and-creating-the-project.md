@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 05: Project Setup** · Lesson 5.2
+
 # Lesson 5.2: Setting Up Git, GitHub, and Creating the Project
+
+![Phase 05](https://img.shields.io/badge/Phase%2005-Project%20Setup-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -12,10 +32,11 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-Starting with Git and a working "Hello World" skeleton gives you a **safe save point**. Before the AI writes complex feature code, you know:
-1. Your baseline project boots cleanly with zero errors.
-2. Your work is safely backed up on GitHub.
-3. If an AI edit breaks everything tomorrow, you can immediately inspect what changed or revert back to your clean baseline.
+> [!IMPORTANT]
+> Starting with Git and a working "Hello World" skeleton gives you a **safe save point**. Before the AI writes complex feature code, you know:
+> 1. Your baseline project boots cleanly with zero errors.
+> 2. Your work is safely backed up on GitHub.
+> 3. If an AI edit breaks everything tomorrow, you can immediately inspect what changed or revert back to your clean baseline.
 
 ---
 
@@ -68,6 +89,7 @@ Notice `git status` right before `git add .`! That single check prevents acciden
 6. **Start the app locally** and open the local URL in your browser to confirm it runs with zero errors.
 7. **Run `git status`**, verify no secrets or giant dependency folders appear, then make your first commit and push to GitHub.
 
+> [!TIP]
 > **Stuck on GitHub's screens?** Don't waste hours on long Git courses—watch one quick 5–10 minute YouTube walkthrough on creating your first GitHub repo, or screenshot whatever screen you see in Chrome and use [Prompt 6: Break Down a Confusing Screen](../../prompts/03-implementation-prompts.md#prompt-6-break-down-a-confusing-screen-video-concept-or-webpage) so AI guides you button by button.
 
 ---
@@ -100,8 +122,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The agent scaffolds a clean, minimal starter app, configures `.gitignore`, explains how to start the local dev server, and stops before building features.
-- **Warning sign:** The agent generates 40 files, installs 15 extra packages, or scaffolds mock dashboard screens you didn't ask for. Stop and say: *"Keep only the minimal runnable starter matching `docs/architecture.md`."*
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The agent scaffolds a clean, minimal starter app, configures `.gitignore`, explains how to start the local dev server, and stops before building features. | The agent generates 40 files, installs 15 extra packages, or scaffolds mock dashboard screens you didn't ask for. Stop and say: *"Keep only the minimal runnable starter matching `docs/architecture.md`."* |
 
 ---
 
@@ -129,5 +152,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 5.1 Development Environment, Terminal, Packages, and Environment Variables](./01-dev-environment-terminal-and-packages.md) | [Curriculum Index](../README.md) | [Next: 5.3 Setting Up Your Database (SQLite, PostgreSQL, Schemas & Migrations) →](./03-setting-up-your-database.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 5.1 Development Environment, Terminal, Packages, and Environment Variables](./01-dev-environment-terminal-and-packages.md) | [Curriculum Index](../README.md) | [Next: 5.3 Setting Up Your Database (SQLite, PostgreSQL, Schemas & Migrations) →](./03-setting-up-your-database.md) |

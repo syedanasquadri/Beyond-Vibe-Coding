@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 01: Idea & Product Thinking** · Lesson 1.2
+
 # Lesson 1.2: Brainstorming Solutions, Challenging AI, and Defining the MVP
+
+![Phase 01](https://img.shields.io/badge/Phase%2001-Idea%20%26%20Product%20Thinking-7C3AED?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -12,9 +32,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-The #1 reason beginner AI projects fail is trying to build version 5.0 on day one. When you ask AI to brainstorm, it enthusiastically lists logins, notifications, dark mode, social sharing, analytics charts, payment billing, and mobile apps—all at once.
-
-Building too much at once creates complex code that is hard to understand, hard to debug, and almost impossible to finish. Defining a tight **MVP** gives you a small, realistic first version you can actually build, test, and use.
+> [!IMPORTANT]
+> The #1 reason beginner AI projects fail is trying to build version 5.0 on day one. When you ask AI to brainstorm, it enthusiastically lists logins, notifications, dark mode, social sharing, analytics charts, payment billing, and mobile apps—all at once.
+>
+> Building too much at once creates complex code that is hard to understand, hard to debug, and almost impossible to finish. Defining a tight **MVP** gives you a small, realistic first version you can actually build, test, and use.
 
 ---
 
@@ -94,8 +115,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI presents genuinely different ways to solve the problem (e.g., a simple single-page calculator vs. a saved tracker) and openly points out weak assumptions.
-- **Warning sign:** Even when you ask for an MVP, AI frequently sneaks "User authentication and admin dashboard" into the Essential list. Push back immediately if your v1 does not strictly require accounts yet.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI presents genuinely different ways to solve the problem (e.g., a simple single-page calculator vs. a saved tracker) and openly points out weak assumptions. | Even when you ask for an MVP, AI frequently sneaks "User authentication and admin dashboard" into the Essential list. Push back immediately if your v1 does not strictly require accounts yet. |
 
 ---
 
@@ -124,5 +146,13 @@ Take your `problem-statement.md` from Lesson 1.1:
 
 ---
 
-**Navigation:** [← Previous: 1.1 Identifying Problems and Users](./01-problem-and-users.md) | [Curriculum Index](../README.md) | [Next: 2.1 Requirements, User Stories, and Acceptance Criteria →](../02-requirements-and-planning/01-requirements-and-user-stories.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 1.1 Identifying Problems and Users](./01-problem-and-users.md) | [Curriculum Index](../README.md) | [Next: 2.1 Requirements, User Stories, and Acceptance Criteria →](../02-requirements-and-planning/01-requirements-and-user-stories.md) |

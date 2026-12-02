@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 03: UI/UX & Design** · Lesson 3.1
+
 # Lesson 3.1: User Journeys, Screen Inventory, and Wireframes
+
+![Phase 03](https://img.shields.io/badge/Phase%2003-UI%2FUX%20%26%20Design-7C3AED?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -11,7 +31,8 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-If you jump straight into asking an AI agent to build your interface, it will invent extra sidebars, unnecessary pop-ups, and confusing navigation menus. Mapping the user journey and sketching wireframes first forces you to see your app through a first-time user's eyes—while changes still cost 30 seconds on paper instead of 3 hours of rewritten code.
+> [!IMPORTANT]
+> If you jump straight into asking an AI agent to build your interface, it will invent extra sidebars, unnecessary pop-ups, and confusing navigation menus. Mapping the user journey and sketching wireframes first forces you to see your app through a first-time user's eyes—while changes still cost 30 seconds on paper instead of 3 hours of rewritten code.
 
 ---
 
@@ -94,8 +115,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI spots missing practical details—like *"Where does the user go if they accidentally add a typo?"* or *"You have a separate 'Add Item' page, which adds an extra click; put that form inline at the top of the main screen."*
-- **Warning sign:** The AI immediately outputs Tailwind/React code or suggests adding a multi-tab navigation bar when you only have two screens. Ignore the code and stick to the layout critique.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI spots missing practical details—like *"Where does the user go if they accidentally add a typo?"* or *"You have a separate 'Add Item' page, which adds an extra click; put that form inline at the top of the main screen."* | The AI immediately outputs Tailwind/React code or suggests adding a multi-tab navigation bar when you only have two screens. Ignore the code and stick to the layout critique. |
 
 ---
 
@@ -124,5 +146,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 2.2 Creating a Development Plan and Breaking Down Tasks](../02-requirements-and-planning/02-development-plan-and-task-breakdown.md) | [Curriculum Index](../README.md) | [Next: 3.2 Design Direction, AI Design Tools, and Avoiding Generic UI →](./02-design-direction-and-ai-design.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 2.2 Creating a Development Plan and Breaking Down Tasks](../02-requirements-and-planning/02-development-plan-and-task-breakdown.md) | [Curriculum Index](../README.md) | [Next: 3.2 Design Direction, AI Design Tools, and Avoiding Generic UI →](./02-design-direction-and-ai-design.md) |

@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 05: Project Setup** · Lesson 5.1
+
 # Lesson 5.1: Development Environment, Terminal, Packages, and Environment Variables
+
+![Phase 05](https://img.shields.io/badge/Phase%2005-Project%20Setup-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -12,9 +32,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-Many beginners get stuck on day one because they don't know where to type commands, why a project needs packages installed, or where secret API keys belong. Worse, beginners sometimes paste secret keys straight into code files and upload them publicly to GitHub—which bots scan and steal within minutes.
-
-Getting your local workspace clean and safe once makes every future coding session smooth.
+> [!IMPORTANT]
+> Many beginners get stuck on day one because they don't know where to type commands, why a project needs packages installed, or where secret API keys belong. Worse, beginners sometimes paste secret keys straight into code files and upload them publicly to GitHub—which bots scan and steal within minutes.
+>
+> Getting your local workspace clean and safe once makes every future coding session smooth.
 
 ---
 
@@ -102,8 +123,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI explains each terminal command cleanly (e.g., *"This checks your Node version without changing any files"*) and provides an explicit `.gitignore` covering `.env` and dependency folders.
-- **Warning sign:** The AI tells you to run `curl ... | bash` from an unfamiliar URL, asks you to disable security permissions, or hardcodes a sample secret directly in source code instead of using environment variables.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI explains each terminal command cleanly (e.g., *"This checks your Node version without changing any files"*) and provides an explicit `.gitignore` covering `.env` and dependency folders. | The AI tells you to run `curl ... \| bash` from an unfamiliar URL, asks you to disable security permissions, or hardcodes a sample secret directly in source code instead of using environment variables. |
 
 ---
 
@@ -131,5 +153,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 4.2 Project Structure, Auth Basics, and Technical Decisions](../04-system-design-and-architecture/02-project-structure-auth-and-adrs.md) | [Curriculum Index](../README.md) | [Next: 5.2 Setting Up Git, GitHub, and Creating the Project →](./02-git-github-and-creating-the-project.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 4.2 Project Structure, Auth Basics, and Technical Decisions](../04-system-design-and-architecture/02-project-structure-auth-and-adrs.md) | [Curriculum Index](../README.md) | [Next: 5.2 Setting Up Git, GitHub, and Creating the Project →](./02-git-github-and-creating-the-project.md) |

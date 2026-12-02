@@ -1,4 +1,25 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 09: Production Deployment** · Lesson 9.1
+
 # Lesson 9.1: Production Environments, Databases, and Deploying
+
+![Phase 09](https://img.shields.io/badge/Phase%2009-Production%20Deployment-0D9488?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%203%20%C2%B7%20Verify%20%26%20Ship-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [2.5 Note on Tools](#25-note-on-tools)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -12,14 +33,17 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-An app that only works on `http://localhost:3000` on your laptop helps nobody else. Moving to production introduces real-world differences: cloud servers restart, local file storage can vanish on stateless hosts, HTTPS is required, and production databases need real credentials configured in your host's dashboard—not a local `.env` file.
-
-Understanding how deployment works prevents the classic *"It worked on my machine, why did it crash online?"* headache.
+> [!IMPORTANT]
+> An app that only works on `http://localhost:3000` on your laptop helps nobody else. Moving to production introduces real-world differences: cloud servers restart, local file storage can vanish on stateless hosts, HTTPS is required, and production databases need real credentials configured in your host's dashboard—not a local `.env` file.
+>
+> Understanding how deployment works prevents the classic *"It worked on my machine, why did it crash online?"* headache.
 
 ---
 
 ## 2.5 Note on Tools
-Hosting platforms change pricing and dashboards over time. This lesson teaches the **universal concepts** that apply to any standard provider (such as Render, Railway, Fly.io, Vercel, Netlify, or a VPS), so you can deploy anywhere without vendor lock-in.
+
+> [!NOTE]
+> Hosting platforms change pricing and dashboards over time. This lesson teaches the **universal concepts** that apply to any standard provider (such as Render, Railway, Fly.io, Vercel, Netlify, or a VPS), so you can deploy anywhere without vendor lock-in.
 
 ---
 
@@ -64,6 +88,7 @@ Deploying a **Bookmark Vault** app (Frontend + Backend + Postgres Database):
 5. **Enter production environment variables** in your hosting dashboard (generate fresh, strong random secrets for production—never copy `"test123"`).
 6. **Connect your GitHub `main` branch and deploy**, watching the **Build Logs** and **Runtime Logs** carefully.
 
+> [!TIP]
 > **Unfamiliar hosting dashboard?** Watch one quick **5–20 minute YouTube deploy walkthrough** for your chosen host to orient yourself, then never hesitate to screenshot confusing settings in Chrome (blurring/hiding secret values!) or copy-paste build logs into AI with [Prompt 6: Break Down a Confusing Screen](../../prompts/03-implementation-prompts.md#prompt-6-break-down-a-confusing-screen-video-concept-or-webpage).
 
 ---
@@ -97,8 +122,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The agent checks your config files, spots hardcoded `http://localhost:3000` URLs that would break online, checks whether your server listens on the host-provided `PORT` environment variable, and gives clear database persistence advice.
-- **Warning sign:** The agent tells you to commit your `.env` file temporarily *"just to make deployment easier,"* or skips explaining how your database schema gets created in production. Never commit `.env` to Git!
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The agent checks your config files, spots hardcoded `http://localhost:3000` URLs that would break online, checks whether your server listens on the host-provided `PORT` environment variable, and gives clear database persistence advice. | The agent tells you to commit your `.env` file temporarily *"just to make deployment easier,"* or skips explaining how your database schema gets created in production. Never commit `.env` to Git! |
 
 ---
 
@@ -127,5 +153,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 8.1 Branches, Meaningful Commits, Pull Requests, and Small Changes](../08-git-and-collaboration/01-branches-commits-and-pull-requests.md) | [Curriculum Index](../README.md) | [Next: 9.2 Verifying Deployed Applications and Basic Maintenance →](./02-verifying-and-maintaining-live-apps.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 8.1 Branches, Meaningful Commits, Pull Requests, and Small Changes](../08-git-and-collaboration/01-branches-commits-and-pull-requests.md) | [Curriculum Index](../README.md) | [Next: 9.2 Verifying Deployed Applications and Basic Maintenance →](./02-verifying-and-maintaining-live-apps.md) |
