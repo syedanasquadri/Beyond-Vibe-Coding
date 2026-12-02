@@ -1,4 +1,10 @@
+[Handbook Home](../README.md) · [Practical Projects](./README.md) · **Project 01** · [Curriculum](../curriculum/README.md)
+
+---
+
 # Practical Project 1: Daily Focus & Habit Tracker
+
+![Project 01](https://img.shields.io/badge/Project%2001-Beginner-7C3AED?style=flat-square) ![Effort](https://img.shields.io/badge/Effort-1%20Weekend-0F172A?style=flat-square) ![Database](https://img.shields.io/badge/Storage-SQLite%20%2F%20Postgres-0D9488?style=flat-square)
 
 **Difficulty:** Beginner (Recommended First Project)  
 **Estimated Effort:** 1 weekend (working in small, calm 30–45 minute sessions)  

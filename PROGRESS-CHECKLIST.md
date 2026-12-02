@@ -1,6 +1,12 @@
+[Handbook Home](./README.md) · [Start Here](./START-HERE.md) · [Curriculum](./curriculum/README.md) · [Prompts](./prompts/README.md) · [Templates](./templates/README.md) · [Projects](./practical-projects/README.md) · **Checklist**
+
+---
+
 # Learning Progress Checklist
 
-Use this checklist to track your journey through **Build With AI**. Do not rush to check boxes—mark an item complete only after you have read the lesson, practiced the verification step, and finished its exercise.
+![Progress](https://img.shields.io/badge/Checklist-9%20Phases%20%2B%203%20Projects-7C3AED?style=flat-square)
+
+Use this checklist to track your journey through **Beyond Vibe Coding**. Do not rush to check boxes—mark an item complete only after you have read the lesson, practiced the verification step, and finished its exercise.
 
 ---
 

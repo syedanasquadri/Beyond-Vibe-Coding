@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 02: Requirements & Planning** · Lesson 2.2
+
 # Lesson 2.2: Creating a Development Plan and Breaking Down Tasks
+
+![Phase 02](https://img.shields.io/badge/Phase%2002-Requirements%20%26%20Planning-7C3AED?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -11,9 +31,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-AI coding agents perform dramatically better on small, focused tasks than on huge requests. If you hand an AI agent an entire PRD and say *"Implement everything,"* it will generate dozens of files at once, leave subtle bugs hidden everywhere, and overwhelm you during review.
-
-Breaking work into bite-sized milestones means you can build, test, and verify **one small piece at a time**—and if anything goes wrong, you know exactly which step caused it.
+> [!IMPORTANT]
+> AI coding agents perform dramatically better on small, focused tasks than on huge requests. If you hand an AI agent an entire PRD and say *"Implement everything,"* it will generate dozens of files at once, leave subtle bugs hidden everywhere, and overwhelm you during review.
+>
+> Breaking work into bite-sized milestones means you can build, test, and verify **one small piece at a time**—and if anything goes wrong, you know exactly which step caused it.
 
 ---
 
@@ -97,8 +118,9 @@ A Markdown checklist organized into Milestones. For every task include:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI produces a clean, logical sequence starting with a minimal runnable skeleton, then delivering one end-to-end feature at a time, each with a concrete verification step.
-- **Warning sign:** The AI creates vague mega-tasks like *"Build full UI components"* or plans 25 tasks for advanced features you already put Out of Scope. Trim those back immediately.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI produces a clean, logical sequence starting with a minimal runnable skeleton, then delivering one end-to-end feature at a time, each with a concrete verification step. | The AI creates vague mega-tasks like *"Build full UI components"* or plans 25 tasks for advanced features you already put Out of Scope. Trim those back immediately. |
 
 ---
 
@@ -127,5 +149,13 @@ Using your `docs/prd.md`:
 
 ---
 
-**Navigation:** [← Previous: 2.1 Requirements, User Stories, and Acceptance Criteria](./01-requirements-and-user-stories.md) | [Curriculum Index](../README.md) | [Next: 3.1 User Journeys, Screen Inventory, and Wireframes →](../03-ui-ux-and-design/01-user-journeys-and-wireframes.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 2.1 Requirements, User Stories, and Acceptance Criteria](./01-requirements-and-user-stories.md) | [Curriculum Index](../README.md) | [Next: 3.1 User Journeys, Screen Inventory, and Wireframes →](../03-ui-ux-and-design/01-user-journeys-and-wireframes.md) |

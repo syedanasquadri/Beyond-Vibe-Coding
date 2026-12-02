@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 06: AI Implementation** · Lesson 6.2
+
 # Lesson 6.2: Building One Feature at a Time and Reviewing Generated Code
+
+![Phase 06](https://img.shields.io/badge/Phase%2006-AI%20Implementation-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -12,9 +32,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-Writing code is no longer the bottleneck—*reviewing and verifying* code is. If you blindly click "Accept All" on every file an AI agent edits, bugs pile up invisibly until the app collapses and neither you nor the AI knows why.
-
-By building one complete **vertical slice** at a time and reviewing every diff before moving on, you always have a working app—and you actually learn how your own software works.
+> [!IMPORTANT]
+> Writing code is no longer the bottleneck—*reviewing and verifying* code is. If you blindly click "Accept All" on every file an AI agent edits, bugs pile up invisibly until the app collapses and neither you nor the AI knows why.
+>
+> By building one complete **vertical slice** at a time and reviewing every diff before moving on, you always have a working app—and you actually learn how your own software works.
 
 ---
 
@@ -103,8 +124,9 @@ Do NOT edit any files while explaining.
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The agent makes clean, minimal edits strictly within the planned files, explains them clearly, and lists concrete checks for you to run.
-- **Warning sign:** The agent says *"I also took the liberty of refactoring your folder structure / upgrading packages / adding dark mode"* OR claims *"I tested everything and it works"* without actually showing real command output. Never accept unverified claims or unasked-for rewrites.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The agent makes clean, minimal edits strictly within the planned files, explains them clearly, and lists concrete checks for you to run. | The agent says *"I also took the liberty of refactoring your folder structure / upgrading packages / adding dark mode"* OR claims *"I tested everything and it works"* without actually showing real command output. Never accept unverified claims or unasked-for rewrites. |
 
 ---
 
@@ -132,5 +154,13 @@ Do NOT edit any files while explaining.
 
 ---
 
-**Navigation:** [← Previous: 6.1 Communicating with Coding Agents: Inspect, Plan, and Scope](./01-inspect-plan-and-scope.md) | [Curriculum Index](../README.md) | [Next: 7.1 Errors, Logs, Reproduction, and Root-Cause Debugging →](../07-debugging-and-quality/01-errors-logs-and-root-cause-debugging.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 6.1 Communicating with Coding Agents: Inspect, Plan, and Scope](./01-inspect-plan-and-scope.md) | [Curriculum Index](../README.md) | [Next: 7.1 Errors, Logs, Reproduction, and Root-Cause Debugging →](../07-debugging-and-quality/01-errors-logs-and-root-cause-debugging.md) |

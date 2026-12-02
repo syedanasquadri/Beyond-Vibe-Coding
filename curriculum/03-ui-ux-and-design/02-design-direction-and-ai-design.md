@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 03: UI/UX & Design** · Lesson 3.2
+
 # Lesson 3.2: Design Direction, AI Design Tools, and Avoiding Generic UI
+
+![Phase 03](https://img.shields.io/badge/Phase%2003-UI%2FUX%20%26%20Design-7C3AED?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -12,9 +32,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-If you tell an AI coding agent *"Make it look modern and clean,"* you almost always get the same cliché result: a purple-blue gradient, glowing drop shadows, three unnecessary stat cards at the top, oversized rounded boxes, and cramped text. Users immediately recognize that generic template feel—and worse, cluttered decorative widgets distract from the actual task.
-
-Giving your AI agent a clear, simple design direction makes your app feel calm, trustworthy, and tailored to real users.
+> [!IMPORTANT]
+> If you tell an AI coding agent *"Make it look modern and clean,"* you almost always get the same cliché result: a purple-blue gradient, glowing drop shadows, three unnecessary stat cards at the top, oversized rounded boxes, and cramped text. Users immediately recognize that generic template feel—and worse, cluttered decorative widgets distract from the actual task.
+>
+> Giving your AI agent a clear, simple design direction makes your app feel calm, trustworthy, and tailored to real users.
 
 ---
 
@@ -93,8 +114,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI delivers a restrained, coherent style guide with concrete contrast and spacing rules you can save as `docs/design-direction.md` and pass to your coding agent in Phase 6.
-- **Warning sign:** The AI sneaks buzzwords like *"glassmorphism, vibrant gradients, futuristic bento grid"* back in. Reject fluff and insist on clarity and usability for your real user.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI delivers a restrained, coherent style guide with concrete contrast and spacing rules you can save as `docs/design-direction.md` and pass to your coding agent in Phase 6. | The AI sneaks buzzwords like *"glassmorphism, vibrant gradients, futuristic bento grid"* back in. Reject fluff and insist on clarity and usability for your real user. |
 
 ---
 
@@ -123,5 +145,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 3.1 User Journeys, Screen Inventory, and Wireframes](./01-user-journeys-and-wireframes.md) | [Curriculum Index](../README.md) | [Next: 4.1 How Apps Work and Selecting a Tech Stack →](../04-system-design-and-architecture/01-how-apps-work-and-tech-stack.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 3.1 User Journeys, Screen Inventory, and Wireframes](./01-user-journeys-and-wireframes.md) | [Curriculum Index](../README.md) | [Next: 4.1 How Apps Work and Selecting a Tech Stack →](../04-system-design-and-architecture/01-how-apps-work-and-tech-stack.md) |

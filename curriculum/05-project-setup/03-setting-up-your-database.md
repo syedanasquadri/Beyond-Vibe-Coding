@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 05: Project Setup** · Lesson 5.3
+
 # Lesson 5.3: Setting Up Your Database (SQLite, PostgreSQL, Schemas & Migrations)
+
+![Phase 05](https://img.shields.io/badge/Phase%2005-Project%20Setup-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -12,9 +32,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-Beginners often ask an AI agent to build an app that "saves users and items," only to hit confusing crashes like `ECONNREFUSED 127.0.0.1:5432` or `no such table: bookmarks`. Usually nothing is wrong with the app's logic—the database simply wasn't created, started, or initialized with tables yet.
-
-Once you understand the 3-step database setup ritual, connecting any project to SQLite or PostgreSQL becomes predictable and stress-free.
+> [!IMPORTANT]
+> Beginners often ask an AI agent to build an app that "saves users and items," only to hit confusing crashes like `ECONNREFUSED 127.0.0.1:5432` or `no such table: bookmarks`. Usually nothing is wrong with the app's logic—the database simply wasn't created, started, or initialized with tables yet.
+>
+> Once you understand the 3-step database setup ritual, connecting any project to SQLite or PostgreSQL becomes predictable and stress-free.
 
 ---
 
@@ -75,6 +96,7 @@ Setting up the database for [Project 2 (Bookmark Vault)](../../practical-project
 4. **Create and run your initial schema / migration** so your tables exist before you start building UI forms.
 5. **Verify the database actually works** using a `/api/health` check or by inserting and inspecting one test row.
 
+> [!TIP]
 > **If a database dashboard feels unfamiliar:** Don't get lost in long database courses. Search YouTube for a quick **5–20 minute setup video** on your exact tool (for example, *"how to set up Postgres in Neon"*), get the visual idea, then take a screenshot of Chrome or copy-paste what you see on screen into AI using [Prompt 6: Break Down a Confusing Screen](../../prompts/03-implementation-prompts.md#prompt-6-break-down-a-confusing-screen-video-concept-or-webpage)—just remember to hide your password or full connection string first.
 
 ---
@@ -110,8 +132,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The agent explains how to create/connect the database for your OS, configures `.env.example` + `.gitignore`, creates a repeatable migration/init script, and gives you a clear command to verify the tables exist.
-- **Warning sign:** The agent pastes a real password into `db.js` instead of reading `process.env.DATABASE_URL` / `os.environ["DATABASE_URL"]`, OR tells you to run raw `CREATE TABLE` SQL manually inside a GUI without saving a repeatable schema/migration file in your repo (if you don't save the schema in your repo, you won't be able to recreate the tables in production later!).
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The agent explains how to create/connect the database for your OS, configures `.env.example` + `.gitignore`, creates a repeatable migration/init script, and gives you a clear command to verify the tables exist. | The agent pastes a real password into `db.js` instead of reading `process.env.DATABASE_URL` / `os.environ["DATABASE_URL"]`, OR tells you to run raw `CREATE TABLE` SQL manually inside a GUI without saving a repeatable schema/migration file in your repo (if you don't save the schema in your repo, you won't be able to recreate the tables in production later!). |
 
 ---
 
@@ -139,5 +162,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 5.2 Setting Up Git, GitHub, and Creating the Project](./02-git-github-and-creating-the-project.md) | [Curriculum Index](../README.md) | [Next: 6.1 Communicating with Coding Agents: Inspect, Plan, and Scope →](../06-ai-assisted-implementation/01-inspect-plan-and-scope.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 5.2 Setting Up Git, GitHub, and Creating the Project](./02-git-github-and-creating-the-project.md) | [Curriculum Index](../README.md) | [Next: 6.1 Communicating with Coding Agents: Inspect, Plan, and Scope →](../06-ai-assisted-implementation/01-inspect-plan-and-scope.md) |

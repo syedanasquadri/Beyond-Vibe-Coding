@@ -1,4 +1,10 @@
+[Handbook Home](../README.md) · [Practical Projects](./README.md) · **Project 03** · [Curriculum](../curriculum/README.md)
+
+---
+
 # Practical Project 3: RoomPulse — Real-Time Group Chat & Live Presence
+
+![Project 03](https://img.shields.io/badge/Project%2003-Intermediate-0D9488?style=flat-square) ![Effort](https://img.shields.io/badge/Effort-2%E2%80%933%20Weekends-0F172A?style=flat-square) ![Tech](https://img.shields.io/badge/Real--Time-WebSockets%20%2B%20Postgres-7C3AED?style=flat-square)
 
 **Difficulty:** Intermediate  
 **Estimated Effort:** 2–3 weekends  

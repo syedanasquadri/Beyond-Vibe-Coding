@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 07: Debugging & Quality** · Lesson 7.2
+
 # Lesson 7.2: Code Reviews, Testing (Unit, Integration, E2E), and Security Basics
+
+![Phase 07](https://img.shields.io/badge/Phase%2007-Debugging%20%26%20Quality-0D9488?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%203%20%C2%B7%20Verify%20%26%20Ship-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -11,9 +31,10 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-Manual clicking catches obvious crashes, but as your app grows, clicking every button after every small edit gets exhausting—so people stop testing, and old features break silently (**regressions**).
-
-Worse, AI coding agents frequently generate code that "works" in a happy demo but leaves dangerous security holes open (like skipping server-side authorization checks, trusting user input blindly, or exposing secret keys). A few simple habits protect your users and your peace of mind.
+> [!IMPORTANT]
+> Manual clicking catches obvious crashes, but as your app grows, clicking every button after every small edit gets exhausting—so people stop testing, and old features break silently (**regressions**).
+>
+> Worse, AI coding agents frequently generate code that "works" in a happy demo but leaves dangerous security holes open (like skipping server-side authorization checks, trusting user input blindly, or exposing secret keys). A few simple habits protect your users and your peace of mind.
 
 ---
 
@@ -96,8 +117,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The AI checks actual files, highlights concrete gaps (e.g., *"In `src/routes/items.js:34`, there is no check for titles longer than 500 characters"*), and proposes realistic tests covering both success and failure cases.
-- **Warning sign:** The AI says *"Your code looks super secure and production-ready!"* after barely reading one file, OR writes tests that pass only because they mocked out the database and returned fake `true` values. Always inspect tests to make sure they actually exercise real behavior!
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The AI checks actual files, highlights concrete gaps (e.g., *"In `src/routes/items.js:34`, there is no check for titles longer than 500 characters"*), and proposes realistic tests covering both success and failure cases. | The AI says *"Your code looks super secure and production-ready!"* after barely reading one file, OR writes tests that pass only because they mocked out the database and returned fake `true` values. Always inspect tests to make sure they actually exercise real behavior! |
 
 ---
 
@@ -125,5 +147,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 7.1 Errors, Logs, Reproduction, and Root-Cause Debugging](./01-errors-logs-and-root-cause-debugging.md) | [Curriculum Index](../README.md) | [Next: 8.1 Branches, Meaningful Commits, Pull Requests, and Small Changes →](../08-git-and-collaboration/01-branches-commits-and-pull-requests.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 7.1 Errors, Logs, Reproduction, and Root-Cause Debugging](./01-errors-logs-and-root-cause-debugging.md) | [Curriculum Index](../README.md) | [Next: 8.1 Branches, Meaningful Commits, Pull Requests, and Small Changes →](../08-git-and-collaboration/01-branches-commits-and-pull-requests.md) |

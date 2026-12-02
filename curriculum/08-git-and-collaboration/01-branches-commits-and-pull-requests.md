@@ -1,4 +1,24 @@
+[Handbook Home](../../README.md) · [Curriculum](../README.md) · **Phase 08: Git & Collaboration** · Lesson 8.1
+
 # Lesson 8.1: Branches, Meaningful Commits, Pull Requests, and Small Changes
+
+![Phase 08](https://img.shields.io/badge/Phase%2008-Git%20%26%20Collaboration-0D9488?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%203%20%C2%B7%20Verify%20%26%20Ship-0F172A?style=flat-square)
+
+<details>
+<summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>
+
+- [1. What Are We Learning?](#1-what-are-we-learning)
+- [2. Why Does It Matter?](#2-why-does-it-matter)
+- [3. Simple Explanation for a Complete Beginner](#3-simple-explanation-for-a-complete-beginner)
+- [4. Practical Example](#4-practical-example)
+- [5. Step-by-Step Instructions](#5-step-by-step-instructions)
+- [6. Ready-to-Use AI Prompt](#6-ready-to-use-ai-prompt)
+- [7. What to Expect from the AI Agent](#7-what-to-expect-from-the-ai-agent)
+- [8. What You Must Personally Verify](#8-what-you-must-personally-verify)
+- [9. Common Mistakes](#9-common-mistakes)
+- [10. Small Practical Exercise](#10-small-practical-exercise)
+
+</details>
 
 ## 1. What Are We Learning?
 
@@ -12,11 +32,12 @@ In this lesson, you will learn how to:
 
 ## 2. Why Does It Matter?
 
-When you work directly on `main` and make one giant commit called `"updates"`, two painful things happen:
-1. If an AI edit goes sideways after 10 changes, untangling what broke is miserable.
-2. When you work with teammates (or revisit your own code 3 months later), nobody—including you—can tell *why* a change was made.
-
-Using branches, small commits, and Pull Requests gives you a built-in safety net and a clean, reviewable history—whether you build alone or on a team.
+> [!IMPORTANT]
+> When you work directly on `main` and make one giant commit called `"updates"`, two painful things happen:
+> 1. If an AI edit goes sideways after 10 changes, untangling what broke is miserable.
+> 2. When you work with teammates (or revisit your own code 3 months later), nobody—including you—can tell *why* a change was made.
+>
+> Using branches, small commits, and Pull Requests gives you a built-in safety net and a clean, reviewable history—whether you build alone or on a team.
 
 ---
 
@@ -94,8 +115,9 @@ Expected Output:
 
 ## 7. What to Expect from the AI Agent
 
-- **Good response:** The agent spots a stray `console.log("test")` or an unintended edit in an unrelated file, suggests 1–2 crisp commit messages, and writes a clear PR checklist.
-- **Warning sign:** The agent tries to run `git add -A && git push --force` without checking `git status` first. **Mandatory rule:** Never force-push shared branches or commit blindly without reviewing `git status`.
+| Good Response | Warning Sign |
+| :--- | :--- |
+| The agent spots a stray `console.log("test")` or an unintended edit in an unrelated file, suggests 1–2 crisp commit messages, and writes a clear PR checklist. | The agent tries to run `git add -A && git push --force` without checking `git status` first. **Mandatory rule:** Never force-push shared branches or commit blindly without reviewing `git status`. |
 
 ---
 
@@ -123,5 +145,13 @@ Expected Output:
 
 ---
 
-**Navigation:** [← Previous: 7.2 Code Reviews, Testing, and Security Basics](../07-debugging-and-quality/02-testing-code-review-and-security-basics.md) | [Curriculum Index](../README.md) | [Next: 9.1 Production Environments, Databases, and Deploying →](../09-deployment/01-production-environments-and-deploying.md)
+<details>
+<summary><strong>Completed the exercise? Track your progress</strong></summary>
 
+Check off this lesson in [PROGRESS-CHECKLIST.md](../../PROGRESS-CHECKLIST.md) once you have verified every step in Section 8.
+
+</details>
+
+| Previous | Curriculum | Next |
+| :--- | :---: | ---: |
+| [← Previous: 7.2 Code Reviews, Testing, and Security Basics](../07-debugging-and-quality/02-testing-code-review-and-security-basics.md) | [Curriculum Index](../README.md) | [Next: 9.1 Production Environments, Databases, and Deploying →](../09-deployment/01-production-environments-and-deploying.md) |

@@ -1,4 +1,10 @@
+[Handbook Home](../README.md) · [Practical Projects](./README.md) · **Project 02** · [Curriculum](../curriculum/README.md)
+
+---
+
 # Practical Project 2: Personal Bookmark & Reading Vault
+
+![Project 02](https://img.shields.io/badge/Project%2002-Beginner%20%E2%86%92%20Intermediate-4F46E5?style=flat-square) ![Effort](https://img.shields.io/badge/Effort-2%20Weekends-0F172A?style=flat-square) ![Database](https://img.shields.io/badge/Storage-PostgreSQL-0D9488?style=flat-square)
 
 **Difficulty:** Beginner → Intermediate  
 **Estimated Effort:** 2 weekends  

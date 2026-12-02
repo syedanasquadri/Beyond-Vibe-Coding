@@ -1,28 +1,53 @@
-# Build With AI
+<div align="center">
 
-> **Build real-world software applications using AI coding agents—while thinking and working like an actual software engineer.**
+<img src="./assets/hero-banner.png" alt="Beyond Vibe Coding — From prompting AI to building real products." width="100%" />
 
-[![Self-Paced](https://img.shields.io/badge/Format-Self--Paced%20Guide-2ea44f)](#how-to-use-this-repository)
-[![Beginner Friendly](https://img.shields.io/badge/Level-Complete%20Beginner-0969da)](#who-this-is-for)
-[![Vendor Neutral](https://img.shields.io/badge/AI%20Tools-Vendor%20Neutral-6f42c1)](./AI-CODING-AGENTS.md)
+<br />
 
-**Build With AI** is a free, self-paced, practical learning repository for people who want to turn real ideas into working software using AI coding agents—without blindly copying and pasting code they do not understand.
+# Beyond Vibe Coding
+
+### *From prompting AI to building real products.*
+
+<p>
+  <a href="#the-9-phase-engineering-roadmap"><img src="https://img.shields.io/badge/Curriculum-9%20Phases%20%C2%B7%2018%20Lessons-7C3AED?style=for-the-badge" alt="9 Phases, 18 Lessons" /></a>
+  <a href="./practical-projects/README.md"><img src="https://img.shields.io/badge/Projects-3%20Walkthroughs-4F46E5?style=for-the-badge" alt="3 Project Walkthroughs" /></a>
+  <a href="./START-HERE.md"><img src="https://img.shields.io/badge/Level-Complete%20Beginner-0F172A?style=for-the-badge" alt="Complete Beginner" /></a>
+  <a href="./AI-CODING-AGENTS.md"><img src="https://img.shields.io/badge/AI%20Agents-Vendor%20Neutral-0D9488?style=for-the-badge" alt="Vendor Neutral" /></a>
+</p>
+
+**Beyond Vibe Coding** is a free, self-paced developer handbook that teaches beginners how to turn real ideas into working, tested, and deployed software using AI coding agents—while thinking and working like an actual software engineer.
+
+[Get Started →](./START-HERE.md) · [Explore the Curriculum](./curriculum/README.md) · [Browse Prompts](./prompts/README.md) · [Practical Projects](./practical-projects/README.md)
+
+</div>
 
 ---
 
-## Table of Contents
+## Getting Started
 
-- [Who This Is For](#who-this-is-for)
-- [What This Repository Is (and Is Not)](#what-this-repository-is-and-is-not)
-- [Core Teaching Philosophy](#core-teaching-philosophy)
-- [The 9-Phase Engineering Roadmap](#the-9-phase-engineering-roadmap)
-- [Repository Map](#repository-map)
-- [How to Use This Repository](#how-to-use-this-repository)
-- [Mandatory Rules vs. Recommended Practices](#mandatory-rules-vs-recommended-practices)
+New to GitHub, terminals, or building software with AI? Start here—you do **not** need prior programming experience to begin.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>1. Read the Beginner Orientation</h3>
+      <p>Learn how this handbook works, how to avoid getting stuck in endless tutorial loops, and how to use screenshots and AI breakdowns to unblock yourself fast.</p>
+      <p><a href="./START-HERE.md"><strong>Open START-HERE.md →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>2. Pick Your AI Tooling Setup</h3>
+      <p>Understand the differences between chat assistants, AI IDEs, and terminal coding agents—and learn how to keep your project portable without vendor lock-in.</p>
+      <p><a href="./AI-CODING-AGENTS.md"><strong>Read AI-CODING-AGENTS.md →</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> **How to follow this handbook:** Work through [Phases 1 to 9](./curriculum/README.md) in order while building either your own small idea or one of the three [Practical Projects](./practical-projects/README.md), tracking milestones in [PROGRESS-CHECKLIST.md](./PROGRESS-CHECKLIST.md).
 
 ---
 
-## Who This Is For
+## Who This Is For & Scope
 
 This resource is built for you if you:
 
@@ -31,11 +56,7 @@ This resource is built for you if you:
 - Want to use AI coding agents (like IDE agents, terminal agents, or chat assistants) to write the code.
 - Want to **understand what the AI is building**, make sound product and engineering decisions, and ship software that actually works reliably.
 
----
-
-## What This Repository Is (and Is Not)
-
-| This Repository **IS** | This Repository **IS NOT** |
+| This Handbook **IS** | This Handbook **IS NOT** |
 | :--- | :--- |
 | A practical, step-by-step engineering workflow for building real apps with AI | A traditional programming syntax or computer science theory course |
 | A structured curriculum from raw idea to live, deployed application | A random collection of "magic" one-line AI prompts |
@@ -46,74 +67,124 @@ This resource is built for you if you:
 
 ## Core Teaching Philosophy
 
-**AI is your implementation assistant. You are the product owner and engineering decision-maker.**
+> [!NOTE]
+> **AI is your implementation assistant. You are the product owner and engineering decision-maker.**
 
 An AI coding agent can type code much faster than a human, but it does not understand your users, your business goals, or the real-world consequences of a broken feature or leaked password. When you hand over decision-making to AI, projects collapse into tangled code that breaks every time you add a feature.
 
 Throughout every lesson, you will practice six core habits:
 
-1. **Think before prompting** — Clarify the problem and user need before asking AI to write anything.
-2. **Understand before implementing** — Know what a feature is supposed to do and how the pieces connect.
-3. **Plan before coding** — Break work into small, reviewable steps instead of asking for an entire app at once.
-4. **Review before accepting** — Read what the AI changed and ask it to explain anything unclear.
-5. **Test before shipping** — Verify behavior yourself with real inputs, edge cases, and automated checks.
-6. **Never blindly trust AI-generated code** — AI sounds confident even when it makes mistakes, invents features, or introduces security bugs.
+| # | Core Habit | What It Prevents |
+| :---: | :--- | :--- |
+| **1** | **Think before prompting** — Clarify the problem and user need before asking AI to write anything. | Building bloated features nobody wants |
+| **2** | **Understand before implementing** — Know what a feature is supposed to do and how the pieces connect. | Fragile black-box code you cannot maintain |
+| **3** | **Plan before coding** — Break work into small, reviewable steps instead of asking for an entire app at once. | Tangled multi-file rewrites and half-working screens |
+| **4** | **Review before accepting** — Read what the AI changed and ask it to explain anything unclear. | Silent regressions and unapproved architectural drift |
+| **5** | **Test before shipping** — Verify behavior yourself with real inputs, edge cases, and automated checks. | Broken forms, data loss, and false "it works" claims |
+| **6** | **Never blindly trust AI-generated code** — AI sounds confident even when it invents features or introduces security bugs. | Exposed secrets and missing permission checks |
 
 ---
 
 ## The 9-Phase Engineering Roadmap
 
-```text
-[1. Idea & Product] ──▶ [2. Requirements & Plan] ──▶ [3. UI/UX & Design]
-                                                             │
-[6. AI Implementation] ◀── [5. Project Setup] ◀── [4. System Architecture]
-        │
-        ▼
-[7. Debugging & Quality] ──▶ [8. Git & Collaboration] ──▶ [9. Deployment]
+```mermaid
+flowchart LR
+    subgraph S1["Stage 1 · Discover & Design"]
+        direction TB
+        P1["1. Idea & Product Thinking"] --> P2["2. Requirements & Planning"] --> P3["3. UI/UX & Design"]
+    end
+
+    subgraph S2["Stage 2 · Architect & Build"]
+        direction TB
+        P4["4. System Architecture"] --> P5["5. Project Setup & DB"] --> P6["6. AI Implementation"]
+    end
+
+    subgraph S3["Stage 3 · Verify & Ship"]
+        direction TB
+        P7["7. Debugging & Quality"] --> P8["8. Git & Collaboration"] --> P9["9. Production Deployment"]
+    end
+
+    P3 --> P4
+    P6 --> P7
+
+    classDef discover fill:#1E1B4B,stroke:#8B5CF6,stroke-width:2px,color:#F8FAFC
+    classDef build fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
+    classDef ship fill:#0B1F24,stroke:#2DD4BF,stroke-width:2px,color:#F8FAFC
+
+    class P1,P2,P3 discover
+    class P4,P5,P6 build
+    class P7,P8,P9 ship
 ```
 
-| Phase | Focus | Lessons |
+### Curriculum Phase Navigator
+
+| Stage | Phase | Focus & Core Skills | Lessons |
+| :--- | :---: | :--- | :--- |
+| **Discover & Design** | **01** | **Idea & Product Thinking** — Problems, users, challenging AI, MVP scope | [1.1 Problems & Users](./curriculum/01-idea-and-product-thinking/01-problem-and-users.md) · [1.2 Brainstorming & MVP](./curriculum/01-idea-and-product-thinking/02-brainstorming-and-mvp.md) |
+| **Discover & Design** | **02** | **Requirements & Planning** — User stories, acceptance criteria, task breakdown | [2.1 Requirements & Stories](./curriculum/02-requirements-and-planning/01-requirements-and-user-stories.md) · [2.2 Development Plan](./curriculum/02-requirements-and-planning/02-development-plan-and-task-breakdown.md) |
+| **Discover & Design** | **03** | **UI/UX & Design** — User journeys, wireframes, avoiding generic AI UI | [3.1 Journeys & Wireframes](./curriculum/03-ui-ux-and-design/01-user-journeys-and-wireframes.md) · [3.2 Design Direction](./curriculum/03-ui-ux-and-design/02-design-direction-and-ai-design.md) |
+| **Architect & Build** | **04** | **System Design & Architecture** — Tech stacks, folders, auth vs. authorization | [4.1 Apps & Tech Stacks](./curriculum/04-system-design-and-architecture/01-how-apps-work-and-tech-stack.md) · [4.2 Structure, Auth & ADRs](./curriculum/04-system-design-and-architecture/02-project-structure-auth-and-adrs.md) |
+| **Architect & Build** | **05** | **Project Setup** — Terminal, packages, `.env`, Git/GitHub, SQLite & Postgres | [5.1 Env & Packages](./curriculum/05-project-setup/01-dev-environment-terminal-and-packages.md) · [5.2 Git & Project Init](./curriculum/05-project-setup/02-git-github-and-creating-the-project.md) · [5.3 Database Setup](./curriculum/05-project-setup/03-setting-up-your-database.md) |
+| **Architect & Build** | **06** | **AI-Assisted Implementation** — Inspect first, vertical slices, code review | [6.1 Inspect, Plan & Scope](./curriculum/06-ai-assisted-implementation/01-inspect-plan-and-scope.md) · [6.2 Vertical Slices & Review](./curriculum/06-ai-assisted-implementation/02-vertical-slices-and-code-review.md) |
+| **Verify & Ship** | **07** | **Debugging & Quality** — Stack traces, logs, root cause, tests & security | [7.1 Root-Cause Debugging](./curriculum/07-debugging-and-quality/01-errors-logs-and-root-cause-debugging.md) · [7.2 Testing & Security](./curriculum/07-debugging-and-quality/02-testing-code-review-and-security-basics.md) |
+| **Verify & Ship** | **08** | **Git & Collaboration** — Feature branches, meaningful commits, small PRs | [8.1 Branches, Commits & PRs](./curriculum/08-git-and-collaboration/01-branches-commits-and-pull-requests.md) |
+| **Verify & Ship** | **09** | **Deployment** — Production DBs, env vars, live verification & maintenance | [9.1 Production & Deploying](./curriculum/09-deployment/01-production-environments-and-deploying.md) · [9.2 Live Smoke Tests](./curriculum/09-deployment/02-verifying-and-maintaining-live-apps.md) |
+
+---
+
+## Prompts, Templates & Practical Projects
+
+Beyond the 18 lessons, this handbook includes reusable engineering tools you copy directly into your own projects:
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Contextual Prompts</h3>
+      <p>19 structured prompts across all 9 phases—enforcing context, boundaries, inspect-first habits, screen breakdowns, and verification.</p>
+      <p><a href="./prompts/README.md"><strong>Open Prompt Library →</strong></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Document Templates</h3>
+      <p>Copy-ready Markdown templates for PRDs, Architecture Docs, Feature Plans, Bug Reports, and Test Plans stored right inside your repo.</p>
+      <p><a href="./templates/README.md"><strong>Browse Templates →</strong></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Practical Projects</h3>
+      <p>Three progressive 9-phase walkthroughs: a single-user Habit Tracker, a multi-user Bookmark Vault, and a real-time WebSocket Chat app.</p>
+      <p><a href="./practical-projects/README.md"><strong>Explore Walkthroughs →</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Complete Handbook Map
+
+<details>
+<summary><strong>Expand full directory & reference guide</strong></summary>
+
+| Resource | Purpose | Link |
 | :--- | :--- | :--- |
-| **Phase 1** | **Idea & Product Thinking** | [01: Problems & Users](./curriculum/01-idea-and-product-thinking/01-problem-and-users.md) · [02: Brainstorming & MVP](./curriculum/01-idea-and-product-thinking/02-brainstorming-and-mvp.md) |
-| **Phase 2** | **Requirements & Planning** | [01: Requirements & User Stories](./curriculum/02-requirements-and-planning/01-requirements-and-user-stories.md) · [02: Development Plans & Task Breakdown](./curriculum/02-requirements-and-planning/02-development-plan-and-task-breakdown.md) |
-| **Phase 3** | **UI/UX & Design** | [01: User Journeys & Wireframes](./curriculum/03-ui-ux-and-design/01-user-journeys-and-wireframes.md) · [02: Design Direction & AI Design](./curriculum/03-ui-ux-and-design/02-design-direction-and-ai-design.md) |
-| **Phase 4** | **System Design & Architecture** | [01: How Apps Work & Tech Stacks](./curriculum/04-system-design-and-architecture/01-how-apps-work-and-tech-stack.md) · [02: Structure, Auth & Decisions](./curriculum/04-system-design-and-architecture/02-project-structure-auth-and-adrs.md) |
-| **Phase 5** | **Project Setup** | [01: Dev Environment, Terminal & Packages](./curriculum/05-project-setup/01-dev-environment-terminal-and-packages.md) · [02: Git, GitHub & Creating the Project](./curriculum/05-project-setup/02-git-github-and-creating-the-project.md) · [03: Setting Up Your Database](./curriculum/05-project-setup/03-setting-up-your-database.md) |
-| **Phase 6** | **AI-Assisted Implementation** | [01: Inspect, Plan & Scope Tasks](./curriculum/06-ai-assisted-implementation/01-inspect-plan-and-scope.md) · [02: Vertical Slices & Code Review](./curriculum/06-ai-assisted-implementation/02-vertical-slices-and-code-review.md) |
-| **Phase 7** | **Debugging & Quality** | [01: Errors, Logs & Root-Cause Debugging](./curriculum/07-debugging-and-quality/01-errors-logs-and-root-cause-debugging.md) · [02: Testing, Reviews & Security Basics](./curriculum/07-debugging-and-quality/02-testing-code-review-and-security-basics.md) |
-| **Phase 8** | **Git & Collaboration** | [01: Branches, Commits & Pull Requests](./curriculum/08-git-and-collaboration/01-branches-commits-and-pull-requests.md) |
-| **Phase 9** | **Deployment** | [01: Production Environments & Deploying](./curriculum/09-deployment/01-production-environments-and-deploying.md) · [02: Verifying & Maintaining Live Apps](./curriculum/09-deployment/02-verifying-and-maintaining-live-apps.md) |
+| **Beginner Orientation** | How to navigate GitHub, unblock yourself fast, and work through lessons | [START-HERE.md](./START-HERE.md) |
+| **AI Coding Agents Guide** | Choosing and switching between AI coding tools without vendor lock-in | [AI-CODING-AGENTS.md](./AI-CODING-AGENTS.md) |
+| **Curriculum Index** | Full 9-phase map and 10-part lesson framework | [curriculum/README.md](./curriculum/README.md) |
+| **Prompt Library** | Reusable contextual prompts for every phase | [prompts/README.md](./prompts/README.md) |
+| **Document Templates** | PRDs, feature plans, architecture docs, bug reports, and test plans | [templates/README.md](./templates/README.md) |
+| **Practical Projects** | Three progressive end-to-end project walkthroughs | [practical-projects/README.md](./practical-projects/README.md) |
+| **Technical Glossary** | Plain-English definitions of engineering & AI-coding terms | [GLOSSARY.md](./GLOSSARY.md) |
+| **External Resources** | Carefully selected free official docs and beginner references | [resources/README.md](./resources/README.md) |
+| **Progress Checklist** | Track your journey from Phase 1 to live deployment | [PROGRESS-CHECKLIST.md](./PROGRESS-CHECKLIST.md) |
 
----
-
-## Repository Map
-
-- **[START-HERE.md](./START-HERE.md)** — Your first stop if you have never built software or used GitHub before.
-- **[curriculum/](./curriculum/README.md)** — All 18 numbered lessons across the 9 phases of building software.
-- **[AI-CODING-AGENTS.md](./AI-CODING-AGENTS.md)** — How to choose, use, and switch between AI coding agents without vendor lock-in.
-- **[prompts/](./prompts/README.md)** — Reusable, contextual prompt templates for planning, designing, coding, debugging, and reviewing.
-- **[templates/](./templates/README.md)** — Ready-to-use Markdown templates for PRDs, feature plans, architecture docs, bug reports, and test plans.
-- **[practical-projects/](./practical-projects/README.md)** — Three progressive end-to-end project walkthroughs (from single-user MVP to real-time WebSockets) applying all 9 phases.
-- **[GLOSSARY.md](./GLOSSARY.md)** — Plain-English definitions of technical terms used across the curriculum.
-- **[resources/](./resources/README.md)** — Carefully selected free external guides and official documentation.
-- **[PROGRESS-CHECKLIST.md](./PROGRESS-CHECKLIST.md)** — A personal checklist to track your progress from Phase 1 to deployment.
-
----
-
-## How to Use This Repository
-
-1. **Read [START-HERE.md](./START-HERE.md)** to orient yourself and understand how to work through the lessons.
-2. **Skim [AI-CODING-AGENTS.md](./AI-CODING-AGENTS.md)** so you know what tools are available without getting locked into one vendor.
-3. **Follow the [curriculum](./curriculum/README.md) in order (Phases 1 to 9)** while working on either your own small idea or one of the [practical projects](./practical-projects/README.md).
-4. **Keep the [templates](./templates/README.md) and [prompts](./prompts/README.md) open** as working tools—copy them into your own project folder as you build.
-5. **Check off milestones in [PROGRESS-CHECKLIST.md](./PROGRESS-CHECKLIST.md)** and look up unfamiliar terms in [GLOSSARY.md](./GLOSSARY.md).
+</details>
 
 ---
 
 ## Mandatory Rules vs. Recommended Practices
 
-Throughout these lessons, you will see two categories of guidance:
+Throughout **Beyond Vibe Coding**, you will see two clear levels of guidance:
 
-- **Mandatory Rules** are non-negotiable engineering safeguards (for example: never paste passwords or API keys into public code, never accept AI changes without inspecting or testing them, and always verify authentication checks on the server).
-- **Recommended Practices** are proven habits and conventions that make projects easier to manage (for example: using a specific folder layout, writing Architecture Decision Records, or picking a particular hosting provider). You can adapt recommended practices as you gain experience.
+> [!CAUTION]
+> **Mandatory Rules** are non-negotiable engineering safeguards: never paste passwords or API keys into public code or AI prompts, never accept AI changes without inspecting diffs and testing behavior, and always enforce authentication and ownership checks on the server.
 
+> [!TIP]
+> **Recommended Practices** are proven habits and conventions that keep projects clean and easy to maintain—such as specific folder structures, Architecture Decision Records, vertical slices, or hosting choices. Adapt recommended practices as you gain experience.
