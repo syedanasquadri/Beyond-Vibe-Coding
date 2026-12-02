@@ -2,7 +2,7 @@
 
 # Lesson 2.1: Requirements, User Stories, and Acceptance Criteria
 
-![Phase 02](https://img.shields.io/badge/Phase%2002-Requirements%20%26%20Planning-7C3AED?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-0F172A?style=flat-square)
+![Phase 02](https://img.shields.io/badge/Phase%2002-Requirements%20%26%20Planning-C5A03F?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-111111?style=flat-square)
 
 <details>
 <summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>

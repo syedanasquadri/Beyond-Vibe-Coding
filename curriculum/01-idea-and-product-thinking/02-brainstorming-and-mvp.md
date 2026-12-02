@@ -2,7 +2,7 @@
 
 # Lesson 1.2: Brainstorming Solutions, Challenging AI, and Defining the MVP
 
-![Phase 01](https://img.shields.io/badge/Phase%2001-Idea%20%26%20Product%20Thinking-7C3AED?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-0F172A?style=flat-square)
+![Phase 01](https://img.shields.io/badge/Phase%2001-Idea%20%26%20Product%20Thinking-C5A03F?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-111111?style=flat-square)
 
 <details>
 <summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>

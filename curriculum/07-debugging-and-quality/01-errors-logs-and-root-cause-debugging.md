@@ -2,7 +2,7 @@
 
 # Lesson 7.1: Errors, Logs, Reproduction, and Root-Cause Debugging
 
-![Phase 07](https://img.shields.io/badge/Phase%2007-Debugging%20%26%20Quality-0D9488?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%203%20%C2%B7%20Verify%20%26%20Ship-0F172A?style=flat-square)
+![Phase 07](https://img.shields.io/badge/Phase%2007-Debugging%20%26%20Quality-C5A03F?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%203%20%C2%B7%20Verify%20%26%20Ship-111111?style=flat-square)
 
 <details>
 <summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>

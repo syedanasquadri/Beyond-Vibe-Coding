@@ -4,8 +4,8 @@
 
 # Practical Project Walkthroughs
 
-![Walkthroughs](https://img.shields.io/badge/Projects-3%20Progressive%20Apps-4F46E5?style=flat-square)
-![Vendor Neutral](https://img.shields.io/badge/Stack-Flexible%20%26%20Portable-0D9488?style=flat-square)
+![Walkthroughs](https://img.shields.io/badge/Projects-3%20Progressive%20Apps-18181B?style=flat-square)
+![Vendor Neutral](https://img.shields.io/badge/Stack-Flexible%20%26%20Portable-C5A03F?style=flat-square)
 
 Reading lessons gives you the concepts; walking through real projects shows how all **9 phases** fit together from a blank folder to a live deployed URL.
 
@@ -20,13 +20,11 @@ Reading lessons gives you the concepts; walking through real projects shows how 
 flowchart LR
     P1["Project 1 · Habit Tracker<br/>Single-User · SQLite · Basic CRUD"] --> P2["Project 2 · Reading Vault<br/>Multi-User Auth · PostgreSQL · Isolation"] --> P3["Project 3 · RoomPulse Chat<br/>WebSockets · Presence · wss:// Hosting"]
 
-    classDef p1 fill:#1E1B4B,stroke:#8B5CF6,stroke-width:2px,color:#F8FAFC
-    classDef p2 fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
-    classDef p3 fill:#0B1F24,stroke:#2DD4BF,stroke-width:2px,color:#F8FAFC
+    classDef yNode fill:#141416,stroke:#C5A03F,stroke-width:2px,color:#FAFAFA
+    classDef wNode fill:#141416,stroke:#FFFFFF,stroke-width:2px,color:#FAFAFA
 
-    class P1 p1
-    class P2 p2
-    class P3 p3
+    class P1,P3 yNode
+    class P2 wNode
 ```
 
 ---

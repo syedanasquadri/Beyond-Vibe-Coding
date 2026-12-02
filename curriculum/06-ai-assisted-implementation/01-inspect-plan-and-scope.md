@@ -2,7 +2,7 @@
 
 # Lesson 6.1: Communicating with Coding Agents: Inspect, Plan, and Scope
 
-![Phase 06](https://img.shields.io/badge/Phase%2006-AI%20Implementation-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+![Phase 06](https://img.shields.io/badge/Phase%2006-AI%20Implementation-18181B?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-111111?style=flat-square)
 
 <details>
 <summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>

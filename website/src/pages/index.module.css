@@ -1,0 +1,530 @@
+.pageWrap {
+  overflow-x: hidden;
+}
+
+/* Hero Section — Restrained Black, White & Muted Gold */
+.hero {
+  position: relative;
+  padding: 4.5rem 0 4rem;
+  border-bottom: 1px solid var(--bvc-border-subtle);
+  background: var(--ifm-background-color);
+}
+
+[data-theme='dark'] .hero {
+  background: #09090b;
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--bvc-yellow-tint);
+  border: 1px solid rgba(184, 150, 53, 0.45);
+  color: var(--bvc-yellow-deep);
+  margin-bottom: 1.15rem;
+}
+
+[data-theme='dark'] .eyebrow {
+  color: #d6b24c;
+}
+
+.tagline {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--bvc-yellow-deep);
+  margin-bottom: 0.65rem;
+  letter-spacing: -0.01em;
+}
+
+[data-theme='dark'] .tagline {
+  color: #d6b24c;
+}
+
+.heroTitle {
+  font-family: var(--ifm-heading-font-family);
+  font-size: clamp(2.45rem, 4.1vw, 3.45rem);
+  line-height: 1.06;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.15rem;
+}
+
+.heroLead {
+  font-size: 1.06rem;
+  line-height: 1.65;
+  color: var(--bvc-text-muted);
+  margin-bottom: 1.75rem;
+  max-width: 560px;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 1.75rem;
+}
+
+.primaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.82rem 1.45rem;
+  border-radius: 8px;
+  background: #d6b24c;
+  color: #09090b !important;
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 700;
+  font-size: 0.96rem;
+  text-decoration: none !important;
+  border: 1px solid #b89635;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.primaryBtn:hover {
+  background: #dfc16b;
+  transform: translateY(-1px);
+}
+
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.82rem 1.35rem;
+  border-radius: 8px;
+  background: var(--bvc-card-bg);
+  color: var(--ifm-font-color-base) !important;
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 700;
+  font-size: 0.96rem;
+  text-decoration: none !important;
+  border: 1px solid var(--bvc-border-subtle);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.secondaryBtn:hover {
+  border-color: #b89635;
+  transform: translateY(-1px);
+}
+
+.starBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.82rem 1.25rem;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ifm-font-color-base) !important;
+  font-family: var(--ifm-font-family-monospace);
+  font-weight: 600;
+  font-size: 0.88rem;
+  text-decoration: none !important;
+  border: 1px solid var(--bvc-border-subtle);
+  transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.starBtn:hover {
+  border-color: #b89635;
+  color: var(--bvc-yellow-deep) !important;
+  transform: translateY(-1px);
+}
+
+[data-theme='dark'] .starBtn:hover {
+  color: #d6b24c !important;
+}
+
+.starIcon {
+  color: #b89635;
+}
+
+[data-theme='dark'] .starIcon {
+  color: #d6b24c;
+}
+
+.heroStats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.84rem;
+  color: var(--bvc-text-muted);
+  font-weight: 500;
+}
+
+.heroStats span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.heroVisual {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--bvc-border-subtle);
+}
+
+.heroVisual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Sections */
+.section {
+  padding: 4.5rem 0;
+}
+
+.sectionAlt {
+  padding: 4.5rem 0;
+  background: var(--ifm-background-surface-color);
+  border-top: 1px solid var(--bvc-border-subtle);
+  border-bottom: 1px solid var(--bvc-border-subtle);
+}
+
+.sectionHead {
+  max-width: 680px;
+  margin-bottom: 2.5rem;
+}
+
+.sectionEyebrow {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bvc-yellow-deep);
+  margin-bottom: 0.45rem;
+}
+
+[data-theme='dark'] .sectionEyebrow {
+  color: #d6b24c;
+}
+
+.sectionTitle {
+  font-family: var(--ifm-heading-font-family);
+  font-size: clamp(1.7rem, 2.8vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.6rem;
+}
+
+.sectionDesc {
+  color: var(--bvc-text-muted);
+  font-size: 1.02rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* 9-Phase Journey Cards */
+.phaseGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.phaseCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.35rem;
+  border-radius: 12px;
+  border: 1px solid var(--bvc-border-subtle);
+  background: var(--ifm-background-color);
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+[data-theme='dark'] .phaseCard {
+  background: #121214;
+}
+
+.phaseCard:hover {
+  border-color: #b89635;
+  transform: translateY(-2px);
+}
+
+.phaseStage1 {
+  border-top: 2px solid #b89635;
+}
+
+.phaseStage2 {
+  border-top: 2px solid #52525b;
+}
+
+[data-theme='dark'] .phaseStage2 {
+  border-top: 2px solid #d4d4d8;
+}
+
+.phaseStage3 {
+  border-top: 2px solid #b89635;
+}
+
+.phaseTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.65rem;
+}
+
+.phaseBadge {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bvc-yellow-deep);
+}
+
+[data-theme='dark'] .phaseBadge {
+  color: #d6b24c;
+}
+
+.stageTag {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--bvc-text-muted);
+}
+
+.phaseTitle {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+}
+
+.phaseSummary {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--bvc-text-muted);
+  margin-bottom: 1rem;
+}
+
+.phaseLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--bvc-border-subtle);
+}
+
+.phaseLink {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Capabilities Grid */
+.capGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.15rem;
+}
+
+.capCard {
+  padding: 1.3rem;
+  border-radius: 10px;
+  border: 1px solid var(--bvc-border-subtle);
+  background: var(--bvc-card-bg);
+}
+
+.capIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: var(--bvc-yellow-tint);
+  border: 1px solid rgba(184, 150, 53, 0.35);
+  color: var(--bvc-yellow-deep);
+  margin-bottom: 0.85rem;
+}
+
+[data-theme='dark'] .capIcon {
+  color: #d6b24c;
+}
+
+.capCard h3 {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.capCard p {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--bvc-text-muted);
+  margin: 0;
+}
+
+/* Workflow Tabs panel */
+.workflowBox {
+  border: 1px solid var(--bvc-border-subtle);
+  border-radius: 12px;
+  padding: 1.5rem;
+  background: var(--ifm-background-color);
+}
+
+[data-theme='dark'] .workflowBox {
+  background: #121214;
+}
+
+/* Resources Grid */
+.resourceGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+
+.resourceCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem;
+  border-radius: 10px;
+  border: 1px solid var(--bvc-border-subtle);
+  background: var(--ifm-background-color);
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+
+[data-theme='dark'] .resourceCard {
+  background: #121214;
+}
+
+.resourceCard:hover {
+  border-color: #b89635;
+  transform: translateY(-2px);
+}
+
+.resourceCard h3 {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0.75rem 0 0.4rem;
+}
+
+.resourceCard p {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--bvc-text-muted);
+  margin-bottom: 0.9rem;
+}
+
+.resourceAction {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--bvc-yellow-deep);
+}
+
+[data-theme='dark'] .resourceAction {
+  color: #d6b24c;
+}
+
+/* Final CTA — Crisp Black Card with Muted Gold Accent */
+.ctaBanner {
+  border-radius: 16px;
+  padding: 3.25rem 2.5rem;
+  text-align: center;
+  background: #09090b;
+  border: 1px solid #27272a;
+  border-top: 3px solid #b89635;
+  color: #fafafa;
+}
+
+.ctaBanner h2 {
+  font-family: var(--ifm-heading-font-family);
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.025em;
+}
+
+.ctaBanner p {
+  max-width: 600px;
+  margin: 0 auto 1.75rem;
+  color: #d4d4d8;
+  font-size: 1.03rem;
+  line-height: 1.6;
+}
+
+.ctaActions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.ctaSecondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.82rem 1.35rem;
+  border-radius: 8px;
+  background: #18181b;
+  color: #fafafa !important;
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 700;
+  text-decoration: none !important;
+  border: 1px solid #3f3f46;
+}
+
+.ctaSecondary:hover {
+  border-color: #b89635;
+}
+
+/* Responsive Breakpoints */
+@media screen and (max-width: 1100px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .capGrid,
+  .resourceGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 820px) {
+  .phaseGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  .hero {
+    padding: 2.75rem 0 2.5rem;
+  }
+
+  .section,
+  .sectionAlt {
+    padding: 3rem 0;
+  }
+
+  .capGrid,
+  .resourceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ctaBanner {
+    padding: 2.25rem 1.25rem;
+  }
+}

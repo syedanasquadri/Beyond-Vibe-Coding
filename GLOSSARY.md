@@ -4,7 +4,7 @@
 
 # Technical Glossary for Beginners
 
-![Reference](https://img.shields.io/badge/Reference-Technical%20Glossary-4F46E5?style=flat-square) ![Audience](https://img.shields.io/badge/Level-Plain%20English-0F172A?style=flat-square)
+![Reference](https://img.shields.io/badge/Reference-Technical%20Glossary-18181B?style=flat-square) ![Audience](https://img.shields.io/badge/Level-Plain%20English-111111?style=flat-square)
 
 Whenever you see an unfamiliar word in a lesson or an AI agent's response, look it up here. Terms are grouped alphabetically for quick scanning.
 

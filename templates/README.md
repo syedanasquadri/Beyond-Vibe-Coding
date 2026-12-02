@@ -4,8 +4,8 @@
 
 # Project Document Templates
 
-![Templates](https://img.shields.io/badge/Templates-5%20Markdown%20Docs-4F46E5?style=flat-square)
-![Portable](https://img.shields.io/badge/Format-Plain%20Markdown-0D9488?style=flat-square)
+![Templates](https://img.shields.io/badge/Templates-5%20Markdown%20Docs-18181B?style=flat-square)
+![Portable](https://img.shields.io/badge/Format-Plain%20Markdown-C5A03F?style=flat-square)
 
 Copy these plain Markdown templates into your own project's `docs/` folder as you work through the 9 phases. Keeping your plans, architecture, and bugs documented in plain Markdown makes your project understandable for you *and* portable across any AI coding agent.
 

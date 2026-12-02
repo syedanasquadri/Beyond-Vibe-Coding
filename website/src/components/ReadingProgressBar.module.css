@@ -1,0 +1,66 @@
+.progressTrack {
+  position: fixed;
+  top: var(--ifm-navbar-height);
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 199;
+  background: transparent;
+  pointer-events: none;
+}
+
+.progressFill {
+  height: 100%;
+  background: #c5a03f;
+  transition: width 100ms ease-out;
+}
+
+.lessonBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--bvc-border-subtle);
+  background: var(--bvc-card-bg);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.82rem;
+}
+
+.lessonMeta {
+  color: var(--bvc-text-muted);
+  font-weight: 500;
+}
+
+.completeBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  border: 1px solid var(--bvc-border-subtle);
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.completeBtn:hover {
+  border-color: #b89635;
+}
+
+.completeBtnDone {
+  border-color: #b89635;
+  background: var(--bvc-yellow-tint);
+  color: var(--bvc-yellow-deep);
+}
+
+[data-theme='dark'] .completeBtnDone {
+  color: #d6b24c;
+}

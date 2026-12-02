@@ -1,0 +1,17 @@
+# Dependencies & Build Artifacts
+website/node_modules/
+website/.docusaurus/
+website/build/
+node_modules/
+.docusaurus/
+build/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.log
