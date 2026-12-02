@@ -4,8 +4,8 @@
 
 # Reusable Contextual Prompts Library
 
-![Prompts](https://img.shields.io/badge/Prompts-19%20Contextual%20Templates-7C3AED?style=flat-square)
-![Philosophy](https://img.shields.io/badge/Pattern-Inspect%20%E2%86%92%20Plan%20%E2%86%92%20Verify-0F172A?style=flat-square)
+![Prompts](https://img.shields.io/badge/Prompts-19%20Contextual%20Templates-C5A03F?style=flat-square)
+![Philosophy](https://img.shields.io/badge/Pattern-Inspect%20%E2%86%92%20Plan%20%E2%86%92%20Verify-111111?style=flat-square)
 
 These prompts are designed for real software engineering workflows—never generic one-liners like *"Build me an app."*
 

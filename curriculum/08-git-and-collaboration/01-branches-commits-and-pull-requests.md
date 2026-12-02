@@ -2,7 +2,7 @@
 
 # Lesson 8.1: Branches, Meaningful Commits, Pull Requests, and Small Changes
 
-![Phase 08](https://img.shields.io/badge/Phase%2008-Git%20%26%20Collaboration-0D9488?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%203%20%C2%B7%20Verify%20%26%20Ship-0F172A?style=flat-square)
+![Phase 08](https://img.shields.io/badge/Phase%2008-Git%20%26%20Collaboration-C5A03F?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%203%20%C2%B7%20Verify%20%26%20Ship-111111?style=flat-square)
 
 <details>
 <summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>

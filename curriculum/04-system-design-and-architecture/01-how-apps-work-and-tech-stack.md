@@ -2,7 +2,7 @@
 
 # Lesson 4.1: How Apps Work and Selecting a Tech Stack
 
-![Phase 04](https://img.shields.io/badge/Phase%2004-System%20Architecture-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+![Phase 04](https://img.shields.io/badge/Phase%2004-System%20Architecture-18181B?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-111111?style=flat-square)
 
 <details>
 <summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>

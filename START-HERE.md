@@ -4,8 +4,8 @@
 
 # Start Here: Absolute Beginner's Guide
 
-![Handbook Guide](https://img.shields.io/badge/Guide-Absolute%20Beginner-7C3AED?style=flat-square)
-![Handbook](https://img.shields.io/badge/Beyond%20Vibe%20Coding-Orientation-0F172A?style=flat-square)
+![Handbook Guide](https://img.shields.io/badge/Guide-Absolute%20Beginner-C5A03F?style=flat-square)
+![Handbook](https://img.shields.io/badge/Beyond%20Vibe%20Coding-Orientation-111111?style=flat-square)
 
 Welcome to **Beyond Vibe Coding**! If this is your first time opening GitHub or thinking about building software, you are in the right place. You do **not** need prior coding experience to begin.
 

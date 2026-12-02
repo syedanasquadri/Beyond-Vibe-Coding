@@ -9,13 +9,17 @@
 ### *From prompting AI to building real products.*
 
 <p>
-  <a href="#the-9-phase-engineering-roadmap"><img src="https://img.shields.io/badge/Curriculum-9%20Phases%20%C2%B7%2018%20Lessons-7C3AED?style=for-the-badge" alt="9 Phases, 18 Lessons" /></a>
-  <a href="./practical-projects/README.md"><img src="https://img.shields.io/badge/Projects-3%20Walkthroughs-4F46E5?style=for-the-badge" alt="3 Project Walkthroughs" /></a>
-  <a href="./START-HERE.md"><img src="https://img.shields.io/badge/Level-Complete%20Beginner-0F172A?style=for-the-badge" alt="Complete Beginner" /></a>
-  <a href="./AI-CODING-AGENTS.md"><img src="https://img.shields.io/badge/AI%20Agents-Vendor%20Neutral-0D9488?style=for-the-badge" alt="Vendor Neutral" /></a>
+  <a href="#the-9-phase-engineering-roadmap"><img src="https://img.shields.io/badge/Curriculum-9%20Phases%20%C2%B7%2018%20Lessons-C5A03F?style=for-the-badge" alt="9 Phases, 18 Lessons" /></a>
+  <a href="./practical-projects/README.md"><img src="https://img.shields.io/badge/Projects-3%20Walkthroughs-18181B?style=for-the-badge" alt="3 Project Walkthroughs" /></a>
+  <a href="./START-HERE.md"><img src="https://img.shields.io/badge/Level-Complete%20Beginner-111111?style=for-the-badge" alt="Complete Beginner" /></a>
+  <a href="./AI-CODING-AGENTS.md"><img src="https://img.shields.io/badge/AI%20Agents-Vendor%20Neutral-C5A03F?style=for-the-badge" alt="Vendor Neutral" /></a>
+  <a href="https://github.com/syedanasquadri/Beyond-Vibe-Coding"><img src="https://img.shields.io/github/stars/syedanasquadri/Beyond-Vibe-Coding?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=C5A03F&labelColor=111111" alt="Star on GitHub" /></a>
 </p>
 
 **Beyond Vibe Coding** is a free, self-paced developer handbook that teaches beginners how to turn real ideas into working, tested, and deployed software using AI coding agents—while thinking and working like an actual software engineer.
+
+> [!TIP]
+> Finding this handbook helpful? Click **★ Star** at the top-right of [this repository](https://github.com/syedanasquadri/Beyond-Vibe-Coding) to save it to your GitHub library and support future updates.
 
 [Get Started →](./START-HERE.md) · [Explore the Curriculum](./curriculum/README.md) · [Browse Prompts](./prompts/README.md) · [Practical Projects](./practical-projects/README.md)
 
@@ -106,17 +110,15 @@ flowchart TB
 
     S1 --> S2 --> S3
 
-    classDef discover fill:#1E1B4B,stroke:#8B5CF6,stroke-width:2px,color:#F8FAFC
-    classDef build fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
-    classDef ship fill:#0B1F24,stroke:#2DD4BF,stroke-width:2px,color:#F8FAFC
+    classDef stageNode fill:#141416,stroke:#C5A03F,stroke-width:2px,color:#FAFAFA
+    classDef midNode fill:#141416,stroke:#FFFFFF,stroke-width:2px,color:#FAFAFA
 
-    class P1,P2,P3 discover
-    class P4,P5,P6 build
-    class P7,P8,P9 ship
+    class P1,P2,P3,P7,P8,P9 stageNode
+    class P4,P5,P6 midNode
 
-    style S1 fill:#13102A,stroke:#7C3AED,stroke-width:1.5px,color:#DDD6FE
-    style S2 fill:#0D1729,stroke:#38BDF8,stroke-width:1.5px,color:#BAE6FD
-    style S3 fill:#0B1E22,stroke:#2DD4BF,stroke-width:1.5px,color:#99F6E4
+    style S1 fill:#09090B,stroke:#C5A03F,stroke-width:1.5px,color:#C5A03F
+    style S2 fill:#09090B,stroke:#52525B,stroke-width:1.5px,color:#FAFAFA
+    style S3 fill:#09090B,stroke:#C5A03F,stroke-width:1.5px,color:#C5A03F
 ```
 
 ### Curriculum Phase Navigator

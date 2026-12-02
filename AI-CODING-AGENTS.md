@@ -4,7 +4,7 @@
 
 # Choosing and Using AI Coding Agents (Without Vendor Lock-In)
 
-![Vendor Neutral](https://img.shields.io/badge/Tooling-Vendor%20Neutral-0D9488?style=flat-square) ![Portable](https://img.shields.io/badge/Context-Markdown%20Docs-7C3AED?style=flat-square)
+![Vendor Neutral](https://img.shields.io/badge/Tooling-Vendor%20Neutral-C5A03F?style=flat-square) ![Portable](https://img.shields.io/badge/Context-Markdown%20Docs-C5A03F?style=flat-square)
 
 <div align="center">
   <img src="./assets/ai-collaboration-loop.png" alt="How You and Your AI Coding Agent Work Together" width="100%" />

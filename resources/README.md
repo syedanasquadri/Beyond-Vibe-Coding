@@ -4,8 +4,8 @@
 
 # Curated External Learning Resources
 
-![Resources](https://img.shields.io/badge/Resources-Official%20Docs%20%26%20Guides-0D9488?style=flat-square)
-![Vendor Neutral](https://img.shields.io/badge/Access-Free%20%26%20Open-0F172A?style=flat-square)
+![Resources](https://img.shields.io/badge/Resources-Official%20Docs%20%26%20Guides-C5A03F?style=flat-square)
+![Vendor Neutral](https://img.shields.io/badge/Access-Free%20%26%20Open-111111?style=flat-square)
 
 > [!TIP]
 > You do **not** need to read every resource below before starting—and do **not** trap yourself in endless multi-hour tutorial playlists! Use this library (or a quick **5–20 minute targeted YouTube walkthrough** for a specific setup step, paired with AI screenshot breakdowns) only for the exact piece you are working on right now.

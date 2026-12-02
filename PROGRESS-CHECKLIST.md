@@ -4,7 +4,7 @@
 
 # Learning Progress Checklist
 
-![Progress](https://img.shields.io/badge/Checklist-9%20Phases%20%2B%203%20Projects-7C3AED?style=flat-square)
+![Progress](https://img.shields.io/badge/Checklist-9%20Phases%20%2B%203%20Projects-C5A03F?style=flat-square)
 
 Use this checklist to track your journey through **Beyond Vibe Coding**. Do not rush to check boxes—mark an item complete only after you have read the lesson, practiced the verification step, and finished its exercise.
 

@@ -4,8 +4,8 @@
 
 # Curriculum Index
 
-![Curriculum](https://img.shields.io/badge/Curriculum-9%20Phases%20%C2%B7%2018%20Lessons-7C3AED?style=flat-square)
-![Order](https://img.shields.io/badge/Approach-Step%20by%20Step-0D9488?style=flat-square)
+![Curriculum](https://img.shields.io/badge/Curriculum-9%20Phases%20%C2%B7%2018%20Lessons-C5A03F?style=flat-square)
+![Order](https://img.shields.io/badge/Approach-Step%20by%20Step-C5A03F?style=flat-square)
 
 This curriculum walks you through all **9 phases** of turning a raw idea into a working, verified, and deployed software application using AI coding agents.
 

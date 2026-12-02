@@ -2,7 +2,7 @@
 
 # Lesson 3.1: User Journeys, Screen Inventory, and Wireframes
 
-![Phase 03](https://img.shields.io/badge/Phase%2003-UI%2FUX%20%26%20Design-7C3AED?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-0F172A?style=flat-square)
+![Phase 03](https://img.shields.io/badge/Phase%2003-UI%2FUX%20%26%20Design-C5A03F?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%201%20%C2%B7%20Discover%20%26%20Design-111111?style=flat-square)
 
 <details>
 <summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>

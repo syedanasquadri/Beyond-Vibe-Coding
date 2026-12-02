@@ -2,7 +2,7 @@
 
 # Lesson 5.1: Development Environment, Terminal, Packages, and Environment Variables
 
-![Phase 05](https://img.shields.io/badge/Phase%2005-Project%20Setup-4F46E5?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-0F172A?style=flat-square)
+![Phase 05](https://img.shields.io/badge/Phase%2005-Project%20Setup-18181B?style=flat-square) ![Stage](https://img.shields.io/badge/Stage%202%20%C2%B7%20Architect%20%26%20Build-111111?style=flat-square)
 
 <details>
 <summary><strong>Lesson Quick-Jump (10 Sections)</strong></summary>

@@ -4,7 +4,7 @@
 
 # Practical Project 2: Personal Bookmark & Reading Vault
 
-![Project 02](https://img.shields.io/badge/Project%2002-Beginner%20%E2%86%92%20Intermediate-4F46E5?style=flat-square) ![Effort](https://img.shields.io/badge/Effort-2%20Weekends-0F172A?style=flat-square) ![Database](https://img.shields.io/badge/Storage-PostgreSQL-0D9488?style=flat-square)
+![Project 02](https://img.shields.io/badge/Project%2002-Beginner%20%E2%86%92%20Intermediate-18181B?style=flat-square) ![Effort](https://img.shields.io/badge/Effort-2%20Weekends-111111?style=flat-square) ![Database](https://img.shields.io/badge/Storage-PostgreSQL-C5A03F?style=flat-square)
 
 **Difficulty:** Beginner → Intermediate  
 **Estimated Effort:** 2 weekends  

@@ -1,0 +1,223 @@
+.wrap {
+  margin-top: 0.5rem;
+}
+
+.summaryCard {
+  border: 1px solid var(--bvc-border-subtle);
+  background: var(--bvc-card-bg);
+  border-radius: 12px;
+  padding: 1.35rem 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.summaryTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+}
+
+.summaryEyebrow {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bvc-yellow-deep);
+  margin-bottom: 0.25rem;
+}
+
+[data-theme='dark'] .summaryEyebrow {
+  color: #d6b24c;
+}
+
+.summaryCount {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.summaryNote {
+  font-size: 0.88rem;
+  color: var(--bvc-text-muted);
+  margin: 0.35rem 0 0;
+}
+
+.barTrack {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--bvc-border-subtle);
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 999px;
+  background: #c5a03f;
+  transition: width 200ms ease-out;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.filterGroup {
+  display: inline-flex;
+  gap: 0.4rem;
+}
+
+.filterBtn {
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--bvc-border-subtle);
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filterBtnActive {
+  border-color: #b89635;
+  background: var(--bvc-yellow-tint);
+  color: var(--bvc-yellow-deep);
+}
+
+[data-theme='dark'] .filterBtnActive {
+  color: #d6b24c;
+}
+
+.resetBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--bvc-border-subtle);
+  background: transparent;
+  color: var(--bvc-text-muted);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.resetBtn:hover {
+  border-color: #b89635;
+  color: var(--ifm-font-color-base);
+}
+
+.resetBtnConfirm {
+  border-color: #dc2626;
+  color: #dc2626;
+}
+
+.sectionBlock {
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--bvc-border-subtle);
+  border-radius: 10px;
+  padding: 1.1rem 1.25rem;
+  background: var(--ifm-background-color);
+}
+
+[data-theme='dark'] .sectionBlock {
+  background: #101012;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--bvc-border-subtle);
+}
+
+.sectionTitle {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.sectionBadge {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--bvc-text-muted);
+}
+
+.itemList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.itemRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.45rem 0.5rem;
+  border-radius: 8px;
+  transition: background-color 0.12s ease;
+}
+
+.itemRow:hover {
+  background: var(--bvc-card-bg);
+}
+
+.itemLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  cursor: pointer;
+  flex: 1;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.checkbox {
+  margin-top: 0.28rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: #b89635;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.itemDoneText {
+  text-decoration: line-through;
+  color: var(--bvc-text-muted);
+}
+
+.itemLink {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  padding-top: 0.12rem;
+}
+
+.emptyState {
+  padding: 2rem;
+  text-align: center;
+  border: 1px dashed var(--bvc-border-subtle);
+  border-radius: 10px;
+  color: var(--bvc-text-muted);
+}
+
