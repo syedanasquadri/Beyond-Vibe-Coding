@@ -88,24 +88,23 @@ Throughout every lesson, you will practice six core habits:
 ## The 9-Phase Engineering Roadmap
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph S1["Stage 1 · Discover & Design"]
-        direction TB
+        direction LR
         P1["1. Idea & Product Thinking"] --> P2["2. Requirements & Planning"] --> P3["3. UI/UX & Design"]
     end
 
     subgraph S2["Stage 2 · Architect & Build"]
-        direction TB
+        direction LR
         P4["4. System Architecture"] --> P5["5. Project Setup & DB"] --> P6["6. AI Implementation"]
     end
 
     subgraph S3["Stage 3 · Verify & Ship"]
-        direction TB
+        direction LR
         P7["7. Debugging & Quality"] --> P8["8. Git & Collaboration"] --> P9["9. Production Deployment"]
     end
 
-    P3 --> P4
-    P6 --> P7
+    S1 --> S2 --> S3
 
     classDef discover fill:#1E1B4B,stroke:#8B5CF6,stroke-width:2px,color:#F8FAFC
     classDef build fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
@@ -114,6 +113,10 @@ flowchart LR
     class P1,P2,P3 discover
     class P4,P5,P6 build
     class P7,P8,P9 ship
+
+    style S1 fill:#13102A,stroke:#7C3AED,stroke-width:1.5px,color:#DDD6FE
+    style S2 fill:#0D1729,stroke:#38BDF8,stroke-width:1.5px,color:#BAE6FD
+    style S3 fill:#0B1E22,stroke:#2DD4BF,stroke-width:1.5px,color:#99F6E4
 ```
 
 ### Curriculum Phase Navigator
