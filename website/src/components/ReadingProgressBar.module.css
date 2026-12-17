@@ -11,7 +11,7 @@
 
 .progressFill {
   height: 100%;
-  background: #c5a03f;
+  background: #ff6b1a;
   transition: width 100ms ease-out;
 }
 
@@ -52,15 +52,15 @@
 }
 
 .completeBtn:hover {
-  border-color: #b89635;
+  border-color: #ff6b1a;
 }
 
 .completeBtnDone {
-  border-color: #b89635;
-  background: var(--bvc-yellow-tint);
-  color: var(--bvc-yellow-deep);
+  border-color: #ff6b1a;
+  background: var(--bvc-accent-tint);
+  color: var(--bvc-accent-deep);
 }
 
 [data-theme='dark'] .completeBtnDone {
-  color: #d6b24c;
+  color: #ff6b1a;
 }

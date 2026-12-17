@@ -1,66 +1,66 @@
-/* Beyond Vibe Coding — Editorial Black, White & Muted Gold Design System */
+/* Beyond Vibe Coding — handbook theme, sharing its colours and type with the game */
 
 :root {
-  --ifm-color-primary: #8c6d1f;
-  --ifm-color-primary-dark: #755a18;
-  --ifm-color-primary-darker: #634c13;
-  --ifm-color-primary-darkest: #47360c;
-  --ifm-color-primary-light: #a68229;
-  --ifm-color-primary-lighter: #bd9838;
-  --ifm-color-primary-lightest: #d6b24c;
+  --ifm-color-primary: #0a5c9e;
+  --ifm-color-primary-dark: #09538e;
+  --ifm-color-primary-darker: #084e86;
+  --ifm-color-primary-darkest: #07406f;
+  --ifm-color-primary-light: #0b65ae;
+  --ifm-color-primary-lighter: #0c6ab6;
+  --ifm-color-primary-lightest: #0d78ce;
 
   --ifm-background-color: #ffffff;
-  --ifm-background-surface-color: #fafafa;
+  --ifm-background-surface-color: #f1f8fd;
   --ifm-navbar-background-color: rgba(255, 255, 255, 0.94);
-  --ifm-footer-background-color: #09090b;
-  --ifm-font-color-base: #18181b;
-  --ifm-heading-color: #09090b;
+  --ifm-footer-background-color: #0d2137;
+  --ifm-font-color-base: #0d2137;
+  --ifm-heading-color: #0d2137;
 
-  --ifm-font-family-base: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --ifm-heading-font-family: 'Space Grotesk', 'IBM Plex Sans', sans-serif;
-  --ifm-font-family-monospace: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ifm-font-family-base: Figtree, -apple-system, BlinkMacSystemFont, sans-serif;
+  --ifm-heading-font-family: Outfit, Figtree, sans-serif;
+  --ifm-font-family-monospace: ui-monospace, SFMono-Regular, Menlo, monospace;
   --ifm-heading-font-weight: 700;
   --ifm-line-height-base: 1.7;
   --ifm-code-font-size: 91%;
   --ifm-global-radius: 8px;
-  --docusaurus-highlighted-code-line-bg: rgba(197, 160, 63, 0.14);
+  --docusaurus-highlighted-code-line-bg: rgba(124, 203, 246, 0.14);
 
-  --bvc-border-subtle: #e4e4e7;
-  --bvc-card-bg: #fafafa;
-  --bvc-card-hover-border: #b89635;
-  --bvc-text-muted: #52525b;
-  --bvc-yellow: #d6b24c;
-  --bvc-yellow-deep: #7c6018;
-  --bvc-yellow-tint: rgba(197, 160, 63, 0.12);
+  --bvc-border-subtle: #cfdce6;
+  --bvc-card-bg: #f1f8fd;
+  --bvc-card-hover-border: #ff6b1a;
+  --bvc-text-muted: #4a5d70;
+  --bvc-accent: #0d78ce;
+  --bvc-accent-deep: #0a5c9e;
+  --bvc-accent-tint: rgba(124, 203, 246, 0.12);
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #d6b24c;
-  --ifm-color-primary-dark: #c5a03f;
-  --ifm-color-primary-darker: #ae8b32;
-  --ifm-color-primary-darkest: #8a6d23;
-  --ifm-color-primary-light: #dfc16b;
-  --ifm-color-primary-lighter: #e7cf8a;
-  --ifm-color-primary-lightest: #f2e2b3;
+  --ifm-color-primary: #8fd2ff;
+  --ifm-color-primary-dark: #6fc5ff;
+  --ifm-color-primary-darker: #5fbfff;
+  --ifm-color-primary-darkest: #2fabff;
+  --ifm-color-primary-light: #afdfff;
+  --ifm-color-primary-lighter: #bfe5ff;
+  --ifm-color-primary-lightest: #efF9ff;
 
-  --ifm-background-color: #09090b;
-  --ifm-background-surface-color: #111113;
-  --ifm-navbar-background-color: rgba(9, 9, 11, 0.94);
-  --ifm-footer-background-color: #050506;
-  --ifm-toc-border-color: #27272a;
-  --ifm-hr-border-color: #27272a;
-  --ifm-font-color-base: #e4e4e7;
+  --ifm-background-color: #0b1a2a;
+  --ifm-background-surface-color: #13283d;
+  --ifm-navbar-background-color: rgba(11, 26, 42, 0.94);
+  --ifm-footer-background-color: #071320;
+  --ifm-toc-border-color: #2b4560;
+  --ifm-hr-border-color: #2b4560;
+  --ifm-font-color-base: #e9f4fc;
   --ifm-heading-color: #ffffff;
 
-  --docusaurus-highlighted-code-line-bg: rgba(214, 178, 76, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(143, 210, 255, 0.1);
 
-  --bvc-border-subtle: #27272a;
-  --bvc-card-bg: #121214;
-  --bvc-card-hover-border: #b89635;
-  --bvc-text-muted: #a1a1aa;
-  --bvc-yellow: #d6b24c;
-  --bvc-yellow-deep: #d6b24c;
-  --bvc-yellow-tint: rgba(214, 178, 76, 0.1);
+  --bvc-border-subtle: #2b4560;
+  --bvc-card-bg: #13283d;
+  --bvc-card-hover-border: #ff6b1a;
+  --bvc-text-muted: #a9bfd1;
+  --bvc-accent: #8fd2ff;
+  --bvc-accent-deep: #8fd2ff;
+  --bvc-accent-tint: rgba(143, 210, 255, 0.1);
 }
 
 h1,
@@ -86,11 +86,11 @@ h6,
 }
 
 .navbar__link--active {
-  color: var(--bvc-yellow-deep);
+  color: var(--bvc-accent-deep);
 }
 
 [data-theme='dark'] .navbar__link--active {
-  color: var(--bvc-yellow);
+  color: var(--bvc-accent);
 }
 
 /* Readable documentation measure */
@@ -147,7 +147,7 @@ h6,
   font-weight: 600;
 }
 
-/* Admonitions in crisp black / white / muted gold */
+/* Admonitions in the handbook colours */
 .alert {
   border-radius: 8px;
   border: 1px solid var(--bvc-border-subtle);
@@ -160,7 +160,7 @@ h6,
 .alert--info,
 .alert--tip,
 .alert--warning {
-  --ifm-alert-border-color: #b89635;
+  --ifm-alert-border-color: #ff6b1a;
   --ifm-alert-foreground-color: var(--ifm-font-color-base);
 }
 
@@ -179,7 +179,7 @@ h6,
 
 .markdown li.task-list-item input[type='checkbox'] {
   margin-top: 0.38rem;
-  accent-color: #b89635;
+  accent-color: #ff6b1a;
   width: 1rem;
   height: 1rem;
   flex-shrink: 0;
@@ -193,22 +193,22 @@ h6,
 
 .menu__link--active:not(.menu__link--sublist) {
   font-weight: 700;
-  background: var(--bvc-yellow-tint);
-  color: var(--bvc-yellow-deep);
+  background: var(--bvc-accent-tint);
+  color: var(--bvc-accent-deep);
 }
 
 [data-theme='dark'] .menu__link--active:not(.menu__link--sublist) {
-  color: var(--bvc-yellow);
+  color: var(--bvc-accent);
 }
 
 /* Table of contents active link */
 .table-of-contents__link--active {
-  color: var(--bvc-yellow-deep);
+  color: var(--bvc-accent-deep);
   font-weight: 700;
 }
 
 [data-theme='dark'] .table-of-contents__link--active {
-  color: var(--bvc-yellow);
+  color: var(--bvc-accent);
 }
 
 /* Code blocks */

@@ -24,7 +24,7 @@ const config: Config = {
 
   stylesheets: [
     {
-      href: 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap',
+      href: 'https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Outfit:wght@600;700&family=Patrick+Hand&display=swap',
       type: 'text/css',
     },
   ],
@@ -89,7 +89,7 @@ const config: Config = {
   themeConfig: {
     image: 'img/hero-banner.png',
     colorMode: {
-      defaultMode: 'dark',
+      defaultMode: 'light',
       disableSwitch: false,
       respectPrefersColorScheme: true,
     },
@@ -108,13 +108,13 @@ const config: Config = {
       },
       items: [
         {
-          to: '/docs/START-HERE',
-          label: 'Start Here',
+          to: '/play',
+          label: 'Play',
           position: 'left',
         },
         {
           to: '/docs/curriculum',
-          label: 'Curriculum',
+          label: 'Handbook',
           position: 'left',
         },
         {
@@ -139,7 +139,7 @@ const config: Config = {
         },
         {
           href: 'https://github.com/syedanasquadri/Beyond-Vibe-Coding',
-          label: '★ Star on GitHub',
+          label: 'GitHub',
           position: 'right',
         },
       ],

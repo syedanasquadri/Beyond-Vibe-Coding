@@ -25,12 +25,12 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--bvc-yellow-deep);
+  color: var(--bvc-accent-deep);
   margin-bottom: 0.25rem;
 }
 
 [data-theme='dark'] .summaryEyebrow {
-  color: #d6b24c;
+  color: #ff6b1a;
 }
 
 .summaryCount {
@@ -58,7 +58,7 @@
 .barFill {
   height: 100%;
   border-radius: 999px;
-  background: #c5a03f;
+  background: #ff6b1a;
   transition: width 200ms ease-out;
 }
 
@@ -88,13 +88,13 @@
 }
 
 .filterBtnActive {
-  border-color: #b89635;
-  background: var(--bvc-yellow-tint);
-  color: var(--bvc-yellow-deep);
+  border-color: #ff6b1a;
+  background: var(--bvc-accent-tint);
+  color: var(--bvc-accent-deep);
 }
 
 [data-theme='dark'] .filterBtnActive {
-  color: #d6b24c;
+  color: #ff6b1a;
 }
 
 .resetBtn {
@@ -113,7 +113,7 @@
 }
 
 .resetBtn:hover {
-  border-color: #b89635;
+  border-color: #ff6b1a;
   color: var(--ifm-font-color-base);
 }
 
@@ -195,7 +195,7 @@
   margin-top: 0.28rem;
   width: 1.05rem;
   height: 1.05rem;
-  accent-color: #b89635;
+  accent-color: #ff6b1a;
   cursor: pointer;
   flex-shrink: 0;
 }

@@ -27,6 +27,30 @@
 
 ---
 
+## Play It
+
+The fastest way in is the game: **[play Beyond Vibe Coding](https://syedanasquadri.github.io/Beyond-Vibe-Coding/play)**.
+
+You take one app from idea to live in nine chapters. Each chapter has short lessons, a challenge, a mission for your own app and a boss round against Patch, an AI helper who is always sure and often wrong. It is free, needs no account and saves your progress in your browser.
+
+The 18 lessons below are the handbook behind the game.
+
+<details>
+<summary><strong>Run the site locally</strong></summary>
+
+```bash
+cd website
+npm ci
+npm start      # local site
+npm test       # checks the game rules and that every challenge can be solved
+```
+
+The game lives in `website/src/game`. Its questions and missions are plain data in `website/src/game/content`.
+
+</details>
+
+---
+
 ## Getting Started
 
 New to GitHub, terminals, or building software with AI? Start here—you do **not** need prior programming experience to begin.
