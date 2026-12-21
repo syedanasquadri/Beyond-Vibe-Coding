@@ -5,7 +5,7 @@
 .summaryCard {
   border: 1px solid var(--bvc-border-subtle);
   background: var(--bvc-card-bg);
-  border-radius: 12px;
+  border-radius: 4px;
   padding: 1.35rem 1.5rem;
   margin-bottom: 1.75rem;
 }
@@ -20,17 +20,17 @@
 }
 
 .summaryEyebrow {
-  font-family: var(--ifm-font-family-monospace);
+  font-family: var(--ifm-heading-font-family);
   font-size: 0.74rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  text-transform: none;
+  letter-spacing: 0;
   color: var(--bvc-yellow-deep);
   margin-bottom: 0.25rem;
 }
 
 [data-theme='dark'] .summaryEyebrow {
-  color: #d6b24c;
+  color: var(--bvc-green);
 }
 
 .summaryCount {
@@ -58,7 +58,7 @@
 .barFill {
   height: 100%;
   border-radius: 999px;
-  background: #c5a03f;
+  background: var(--bvc-green);
   transition: width 200ms ease-out;
 }
 
@@ -81,20 +81,20 @@
   border: 1px solid var(--bvc-border-subtle);
   background: var(--ifm-background-color);
   color: var(--ifm-font-color-base);
-  font-family: var(--ifm-font-family-monospace);
+  font-family: var(--ifm-heading-font-family);
   font-size: 0.78rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .filterBtnActive {
-  border-color: #b89635;
+  border-color: var(--bvc-green);
   background: var(--bvc-yellow-tint);
   color: var(--bvc-yellow-deep);
 }
 
 [data-theme='dark'] .filterBtnActive {
-  color: #d6b24c;
+  color: var(--bvc-green);
 }
 
 .resetBtn {
@@ -106,14 +106,14 @@
   border: 1px solid var(--bvc-border-subtle);
   background: transparent;
   color: var(--bvc-text-muted);
-  font-family: var(--ifm-font-family-monospace);
+  font-family: var(--ifm-heading-font-family);
   font-size: 0.78rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .resetBtn:hover {
-  border-color: #b89635;
+  border-color: var(--bvc-green);
   color: var(--ifm-font-color-base);
 }
 
@@ -152,7 +152,7 @@
 }
 
 .sectionBadge {
-  font-family: var(--ifm-font-family-monospace);
+  font-family: var(--ifm-heading-font-family);
   font-size: 0.76rem;
   font-weight: 700;
   color: var(--bvc-text-muted);
@@ -173,7 +173,7 @@
   justify-content: space-between;
   gap: 0.75rem;
   padding: 0.45rem 0.5rem;
-  border-radius: 8px;
+  border-radius: 4px;
   transition: background-color 0.12s ease;
 }
 
@@ -195,7 +195,7 @@
   margin-top: 0.28rem;
   width: 1.05rem;
   height: 1.05rem;
-  accent-color: #b89635;
+  accent-color: var(--bvc-green);
   cursor: pointer;
   flex-shrink: 0;
 }
@@ -206,7 +206,7 @@
 }
 
 .itemLink {
-  font-family: var(--ifm-font-family-monospace);
+  font-family: var(--ifm-heading-font-family);
   font-size: 0.78rem;
   font-weight: 600;
   white-space: nowrap;

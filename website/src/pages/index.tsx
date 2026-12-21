@@ -1,475 +1,344 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
 import CodeBlock from '@theme/CodeBlock';
-import {
-  ArrowRight,
-  BookOpen,
-  Bot,
-  Bug,
-  Compass,
-  FileText,
-  FolderKanban,
-  GitBranch,
-  Layers,
-  LayoutTemplate,
-  Lightbulb,
-  ListChecks,
-  Rocket,
-  ShieldCheck,
-  Sparkles,
-  Star,
-  TerminalSquare,
-} from 'lucide-react';
-import heroJourneyUrl from '@site/../assets/hero-journey.png';
 import styles from './index.module.css';
 
-interface PhaseCardItem {
-  phase: string;
-  stage: string;
-  stageClass: string;
-  title: string;
-  summary: string;
-  links: Array<{label: string; to: string}>;
+const REPO_URL = 'https://github.com/syedanasquadri/Beyond-Vibe-Coding';
+
+interface Lesson {
+  label: string;
+  to: string;
 }
 
-const PHASES: PhaseCardItem[] = [
+interface Phase {
+  num: string;
+  title: string;
+  summary: string;
+  lessons: Lesson[];
+}
+
+interface Part {
+  name: string;
+  phases: Phase[];
+}
+
+const PARTS: Part[] = [
   {
-    phase: 'Phase 01',
-    stage: 'Discover & Design',
-    stageClass: styles.phaseStage1,
-    title: 'Idea & Product Thinking',
-    summary:
-      'Identify a real-world frustration, define your specific target user, challenge AI assumptions, and lock a tight MVP.',
-    links: [
-      {label: '1.1 Problems & Users', to: '/docs/curriculum/idea-and-product-thinking/problem-and-users'},
-      {label: '1.2 Brainstorming & MVP', to: '/docs/curriculum/idea-and-product-thinking/brainstorming-and-mvp'},
+    name: 'Part one: Discover and design',
+    phases: [
+      {
+        num: '1',
+        title: 'Idea and product thinking',
+        summary:
+          'Find a real frustration, pick one specific user, question what the AI assumes, and cut the idea down to a small first version.',
+        lessons: [
+          {label: 'Problems, users and statements', to: '/docs/curriculum/idea-and-product-thinking/problem-and-users'},
+          {label: 'Brainstorming and MVP scope', to: '/docs/curriculum/idea-and-product-thinking/brainstorming-and-mvp'},
+        ],
+      },
+      {
+        num: '2',
+        title: 'Requirements and planning',
+        summary:
+          'Turn the idea into user stories with clear acceptance criteria, then break the work into tasks small enough to review.',
+        lessons: [
+          {label: 'Requirements and user stories', to: '/docs/curriculum/requirements-and-planning/requirements-and-user-stories'},
+          {label: 'Development plan and tasks', to: '/docs/curriculum/requirements-and-planning/development-plan-and-task-breakdown'},
+        ],
+      },
+      {
+        num: '3',
+        title: 'UI, UX and design',
+        summary:
+          'Map how people move through the app, sketch rough wireframes, and set visual rules before any AI draws a dashboard for you.',
+        lessons: [
+          {label: 'Journeys and wireframes', to: '/docs/curriculum/ui-ux-and-design/user-journeys-and-wireframes'},
+          {label: 'Design direction and AI tools', to: '/docs/curriculum/ui-ux-and-design/design-direction-and-ai-design'},
+        ],
+      },
     ],
   },
   {
-    phase: 'Phase 02',
-    stage: 'Discover & Design',
-    stageClass: styles.phaseStage1,
-    title: 'Requirements & Planning',
-    summary:
-      'Convert ideas into functional and non-functional requirements, user stories, acceptance criteria, and small tasks.',
-    links: [
-      {label: '2.1 Requirements & Stories', to: '/docs/curriculum/requirements-and-planning/requirements-and-user-stories'},
-      {label: '2.2 Development Plan', to: '/docs/curriculum/requirements-and-planning/development-plan-and-task-breakdown'},
+    name: 'Part two: Architect and build',
+    phases: [
+      {
+        num: '4',
+        title: 'System design and architecture',
+        summary:
+          'Learn how the frontend, backend, API and database fit together, choose a boring and reliable stack, and keep login separate from permissions.',
+        lessons: [
+          {label: 'How apps work and tech stacks', to: '/docs/curriculum/system-design-and-architecture/how-apps-work-and-tech-stack'},
+          {label: 'Structure, auth and ADRs', to: '/docs/curriculum/system-design-and-architecture/project-structure-auth-and-adrs'},
+        ],
+      },
+      {
+        num: '5',
+        title: 'Project setup',
+        summary:
+          'Set up your editor, terminal, packages and secrets, create the GitHub repository, and get a real database running.',
+        lessons: [
+          {label: 'Environment, terminal and packages', to: '/docs/curriculum/project-setup/dev-environment-terminal-and-packages'},
+          {label: 'Git, GitHub and the starter repo', to: '/docs/curriculum/project-setup/git-github-and-creating-the-project'},
+          {label: 'Setting up your database', to: '/docs/curriculum/project-setup/setting-up-your-database'},
+        ],
+      },
+      {
+        num: '6',
+        title: 'AI-assisted implementation',
+        summary:
+          'Make the agent read before it edits, build one complete slice of a feature at a time, and review every line it changes.',
+        lessons: [
+          {label: 'Inspect, plan and scope', to: '/docs/curriculum/ai-assisted-implementation/inspect-plan-and-scope'},
+          {label: 'Vertical slices and code review', to: '/docs/curriculum/ai-assisted-implementation/vertical-slices-and-code-review'},
+        ],
+      },
     ],
   },
   {
-    phase: 'Phase 03',
-    stage: 'Discover & Design',
-    stageClass: styles.phaseStage1,
-    title: 'UI/UX & Design',
-    summary:
-      'Map user journeys, sketch rough wireframes, establish intentional visual rules, and avoid generic AI dashboards.',
-    links: [
-      {label: '3.1 Journeys & Wireframes', to: '/docs/curriculum/ui-ux-and-design/user-journeys-and-wireframes'},
-      {label: '3.2 Design Direction', to: '/docs/curriculum/ui-ux-and-design/design-direction-and-ai-design'},
-    ],
-  },
-  {
-    phase: 'Phase 04',
-    stage: 'Architect & Build',
-    stageClass: styles.phaseStage2,
-    title: 'System Design & Architecture',
-    summary:
-      'Understand frontend, backend, APIs, and databases, select a boring reliable stack, and separate auth vs. ownership.',
-    links: [
-      {label: '4.1 Apps & Tech Stacks', to: '/docs/curriculum/system-design-and-architecture/how-apps-work-and-tech-stack'},
-      {label: '4.2 Structure, Auth & ADRs', to: '/docs/curriculum/system-design-and-architecture/project-structure-auth-and-adrs'},
-    ],
-  },
-  {
-    phase: 'Phase 05',
-    stage: 'Architect & Build',
-    stageClass: styles.phaseStage2,
-    title: 'Project Setup',
-    summary:
-      'Set up your IDE, terminal, packages, .env secrets, Git & GitHub repository, and SQLite or PostgreSQL database.',
-    links: [
-      {label: '5.1 Env, Terminal & Packages', to: '/docs/curriculum/project-setup/dev-environment-terminal-and-packages'},
-      {label: '5.2 Git & Creating the Project', to: '/docs/curriculum/project-setup/git-github-and-creating-the-project'},
-      {label: '5.3 Setting Up Your Database', to: '/docs/curriculum/project-setup/setting-up-your-database'},
-    ],
-  },
-  {
-    phase: 'Phase 06',
-    stage: 'Architect & Build',
-    stageClass: styles.phaseStage2,
-    title: 'AI-Assisted Implementation',
-    summary:
-      'Direct coding agents with inspect-first prompts, build one vertical slice at a time, and review every changed line.',
-    links: [
-      {label: '6.1 Inspect, Plan & Scope', to: '/docs/curriculum/ai-assisted-implementation/inspect-plan-and-scope'},
-      {label: '6.2 Vertical Slices & Review', to: '/docs/curriculum/ai-assisted-implementation/vertical-slices-and-code-review'},
-    ],
-  },
-  {
-    phase: 'Phase 07',
-    stage: 'Verify & Ship',
-    stageClass: styles.phaseStage3,
-    title: 'Debugging & Quality',
-    summary:
-      'Read logs and stack traces, reproduce bugs, investigate root causes, write automated tests, and audit security.',
-    links: [
-      {label: '7.1 Root-Cause Debugging', to: '/docs/curriculum/debugging-and-quality/errors-logs-and-root-cause-debugging'},
-      {label: '7.2 Testing & Security Basics', to: '/docs/curriculum/debugging-and-quality/testing-code-review-and-security-basics'},
-    ],
-  },
-  {
-    phase: 'Phase 08',
-    stage: 'Verify & Ship',
-    stageClass: styles.phaseStage3,
-    title: 'Git & Collaboration',
-    summary:
-      'Work safely on feature branches, write meaningful commit messages, and review small Pull Request diffs.',
-    links: [
-      {label: '8.1 Branches, Commits & PRs', to: '/docs/curriculum/git-and-collaboration/branches-commits-and-pull-requests'},
-    ],
-  },
-  {
-    phase: 'Phase 09',
-    stage: 'Verify & Ship',
-    stageClass: styles.phaseStage3,
-    title: 'Production Deployment',
-    summary:
-      'Configure production databases and environment variables, run incognito smoke tests, and maintain live apps safely.',
-    links: [
-      {label: '9.1 Deploying to Production', to: '/docs/curriculum/deployment/production-environments-and-deploying'},
-      {label: '9.2 Verifying & Maintaining Apps', to: '/docs/curriculum/deployment/verifying-and-maintaining-live-apps'},
+    name: 'Part three: Verify and ship',
+    phases: [
+      {
+        num: '7',
+        title: 'Debugging and quality',
+        summary:
+          'Read logs and stack traces, reproduce the bug before fixing it, write tests that catch regressions, and check the security basics.',
+        lessons: [
+          {label: 'Logs and root-cause debugging', to: '/docs/curriculum/debugging-and-quality/errors-logs-and-root-cause-debugging'},
+          {label: 'Testing, reviews and security', to: '/docs/curriculum/debugging-and-quality/testing-code-review-and-security-basics'},
+        ],
+      },
+      {
+        num: '8',
+        title: 'Git and collaboration',
+        summary:
+          'Work on branches, write commit messages that explain why, and keep pull requests small enough that someone can actually review them.',
+        lessons: [
+          {label: 'Branches, commits and pull requests', to: '/docs/curriculum/git-and-collaboration/branches-commits-and-pull-requests'},
+        ],
+      },
+      {
+        num: '9',
+        title: 'Production deployment',
+        summary:
+          'Configure the production database and environment variables, smoke-test the live app in a private window, and keep it healthy.',
+        lessons: [
+          {label: 'Production and deploying', to: '/docs/curriculum/deployment/production-environments-and-deploying'},
+          {label: 'Live checks and maintenance', to: '/docs/curriculum/deployment/verifying-and-maintaining-live-apps'},
+        ],
+      },
     ],
   },
 ];
 
-const CAPABILITIES = [
+const LOOP = [
   {
-    icon: Lightbulb,
-    title: 'Product thinking',
-    desc: 'Frame real user pain points and challenge weak AI assumptions before writing a line of code.',
+    title: 'Write the plan down',
+    body: 'Scope and architecture live as Markdown in docs/, so every AI tool you use works from the same source of truth.',
+    language: 'markdown',
+    file: 'docs/prd.md',
+    code: `### Story 1: Private vault
+As a signed-in user, only I can see or edit my links.
+- [ ] Signed-out requests to /api/bookmarks get 401
+- [ ] User B can't read User A's bookmark by guessing its ID`,
   },
   {
-    icon: ListChecks,
-    title: 'Requirements & MVP definition',
-    desc: 'Turn fuzzy ideas into clear user stories, acceptance criteria, and ruthless v1 boundaries.',
+    title: 'Give the agent one task',
+    body: 'Never ask for "everything". Ask it to read the code, propose a plan for one task, and wait for your go-ahead.',
+    language: 'text',
+    file: 'prompt',
+    code: `Read docs/prd.md and docs/architecture.md.
+Plan Task 2.1 only. Don't edit files yet.
+List the files you'd change, the edge cases,
+and how we'll check it works.`,
   },
   {
-    icon: LayoutTemplate,
-    title: 'UX and design',
-    desc: 'Map user journeys, sketch wireframes, and avoid cluttered, generic AI-generated templates.',
-  },
-  {
-    icon: Layers,
-    title: 'Software architecture',
-    desc: 'Connect frontend, backend, APIs, databases, and server-side authorization cleanly.',
-  },
-  {
-    icon: Bot,
-    title: 'AI agent workflows',
-    desc: 'Keep context in Markdown docs and enforce inspect-before-edit rules across any AI tool.',
-  },
-  {
-    icon: TerminalSquare,
-    title: 'Incremental development',
-    desc: 'Ship one complete vertical slice at a time—backend, UI integration, and verification.',
-  },
-  {
-    icon: Bug,
-    title: 'Testing and debugging',
-    desc: 'Diagnose stack traces and logs, prevent regressions with tests, and enforce security basics.',
-  },
-  {
-    icon: GitBranch,
-    title: 'Git and deployment',
-    desc: 'Use branches, PR reviews, production databases, env vars, and live smoke testing.',
+    title: 'Check it yourself',
+    body: "Don't take the agent's word for it. Read the diff, run the tests, and click through the flow before you open a pull request.",
+    language: 'bash',
+    file: 'terminal',
+    code: `git diff
+npm test
+# every assertion ran, and every one passed`,
   },
 ];
 
-const RESOURCES = [
-  {
-    icon: Sparkles,
-    title: 'AI Prompts',
-    desc: '19 contextual prompts with clear objectives, boundaries, and verification steps.',
-    to: '/docs/prompts',
-    action: 'Browse prompts →',
-  },
-  {
-    icon: FileText,
-    title: 'Templates',
-    desc: 'Copy-ready Markdown PRDs, feature plans, architecture docs, bug reports, and test plans.',
-    to: '/docs/templates',
-    action: 'Use templates →',
-  },
-  {
-    icon: FolderKanban,
-    title: 'Practical Projects',
-    desc: 'Three progressive walkthroughs from a single-user habit tracker to real-time WebSocket chat.',
-    to: '/docs/practical-projects',
-    action: 'View projects →',
-  },
-  {
-    icon: Compass,
-    title: 'Resources',
-    desc: 'Curated official docs and short targeted guides for web fundamentals, Git, SQL, and security.',
-    to: '/docs/resources',
-    action: 'Explore links →',
-  },
-  {
-    icon: BookOpen,
-    title: 'Glossary',
-    desc: 'Plain-English explanations for 45+ engineering terms whenever AI introduces unfamiliar jargon.',
-    to: '/docs/GLOSSARY',
-    action: 'Look up terms →',
-  },
+const APPENDIX = [
+  {title: 'Prompt library', desc: '19 prompts with a goal, limits and a way to check the result, sorted by phase.', to: '/docs/prompts'},
+  {title: 'Templates', desc: 'PRD, architecture doc, feature plan, bug report and test plan, ready to copy into your repo.', to: '/docs/templates'},
+  {title: 'Practical projects', desc: 'Three builds that get harder: a habit tracker, a reading vault with accounts, and a real-time group chat.', to: '/docs/practical-projects'},
+  {title: 'Choosing an AI coding agent', desc: 'How the main agents differ, and how to set any of them up without getting locked in.', to: '/docs/AI-CODING-AGENTS'},
+  {title: 'Glossary', desc: 'Plain-English meanings for the 45+ terms an AI will throw at you.', to: '/docs/GLOSSARY'},
+  {title: 'Progress checklist', desc: 'Tick off each step as you go. It saves in your browser.', to: '/docs/PROGRESS-CHECKLIST'},
 ];
+
+function ReviewedPrompt(): React.ReactElement {
+  return (
+    <figure className={styles.review} aria-label="A vague prompt, reviewed and rewritten">
+      <div className={styles.reviewHead}>
+        <span className={styles.reviewFile}>prompt.md</span>
+        <span className={styles.reviewStatus}>Changes requested</span>
+      </div>
+
+      <div className={styles.reviewBody}>
+        <div className={`${styles.line} ${styles.lineDel}`}>
+          <span className={styles.sign} aria-hidden="true">−</span>
+          <span><span className={styles.strike}>Build me a full app with login and payments.</span></span>
+          <span className={styles.pin} aria-hidden="true">1</span>
+        </div>
+        <div className={`${styles.line} ${styles.lineAdd}`} style={{'--i': 0} as React.CSSProperties}>
+          <span className={styles.sign} aria-hidden="true">+</span>
+          <span>Read docs/prd.md first.</span>
+        </div>
+        <div className={`${styles.line} ${styles.lineAdd}`} style={{'--i': 1} as React.CSSProperties}>
+          <span className={styles.sign} aria-hidden="true">+</span>
+          <span>Plan Task 2.1 only: email sign-in with a server session.</span>
+          <span className={styles.pin} aria-hidden="true">2</span>
+        </div>
+        <div className={`${styles.line} ${styles.lineAdd}`} style={{'--i': 2} as React.CSSProperties}>
+          <span className={styles.sign} aria-hidden="true">+</span>
+          <span>Don&apos;t edit any files yet.</span>
+          <span className={styles.pin} aria-hidden="true">3</span>
+        </div>
+        <div className={`${styles.line} ${styles.lineAdd}`} style={{'--i': 3} as React.CSSProperties}>
+          <span className={styles.sign} aria-hidden="true">+</span>
+          <span>List the files you&apos;d change and how we&apos;ll test it.</span>
+        </div>
+      </div>
+
+      <ol className={styles.notes}>
+        <li>Too big for one prompt. Who is the user, and what does done look like?</li>
+        <li>One slice at a time, so you can review all of it.</li>
+        <li>Ask for a plan before code. You approve, then it builds.</li>
+      </ol>
+    </figure>
+  );
+}
 
 export default function Home(): React.ReactElement {
   return (
     <Layout
-      title="Beyond Vibe Coding"
-      description="From prompting AI to building real products. A structured developer-learning handbook for building real software with AI coding agents."
+      title="From prompting AI to building real products"
+      description="A free handbook for building real software with AI coding agents: plan, design, direct the agent, check its work and ship."
     >
-      <main className={styles.pageWrap}>
-        {/* Hero */}
-        <section className={styles.hero}>
-          <div className="container">
-            <div className={styles.heroGrid}>
-              <div>
-                <div className={styles.eyebrow}>
-                  <span>Beyond Vibe Coding</span>
-                </div>
-                <p className={styles.tagline}>From prompting AI to building real products.</p>
-                <h1 className={styles.heroTitle}>Stop prompting. Start building.</h1>
-                <p className={styles.heroLead}>
-                  We don&apos;t teach people to simply ask AI to build applications. We teach you
-                  how to think, plan, design, direct AI coding agents, build, verify, and ship real
-                  products—without blindly trusting generated code.
-                </p>
-                <div className={styles.heroActions}>
-                  <Link className={styles.primaryBtn} to="/docs/START-HERE">
-                    Start learning <ArrowRight size={17} />
-                  </Link>
-                  <Link className={styles.secondaryBtn} to="/docs/curriculum">
-                    Explore the curriculum
-                  </Link>
-                  <a
-                    className={styles.starBtn}
-                    href="https://github.com/syedanasquadri/Beyond-Vibe-Coding"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title="Star Beyond Vibe Coding on GitHub to bookmark it and support the project"
-                  >
-                    <Star size={16} className={styles.starIcon} /> Star on GitHub
-                  </a>
-                </div>
-                <div className={styles.heroStats}>
-                  <span>
-                    <ShieldCheck size={16} /> 9 Engineering Phases
-                  </span>
-                  <span>
-                    <BookOpen size={16} /> 18 Guided Lessons
-                  </span>
-                  <span>
-                    <Rocket size={16} /> 3 End-to-End Projects
-                  </span>
-                </div>
-              </div>
-
-              <div className={styles.heroVisual}>
-                <img
-                  src={heroJourneyUrl}
-                  alt="Comparison between blind vibe coding and structured AI software engineering across 3 stages"
-                />
-              </div>
+      <main className={styles.page}>
+        <header className={styles.hero}>
+          <div className={styles.heroText}>
+            <h1 className={styles.heroTitle}>Stop prompting. Start building.</h1>
+            <p className={styles.heroLead}>
+              A free handbook for people who build with AI coding agents. Learn to plan the
+              product, direct the agent, check its work and ship it, so you understand every
+              line that goes live.
+            </p>
+            <div className={styles.actions}>
+              <Link className={styles.btnPrimary} to="/docs/START-HERE">
+                Start learning
+              </Link>
+              <Link className={styles.btnQuiet} to="/docs/curriculum">
+                See the curriculum
+              </Link>
             </div>
+            <p className={styles.heroMeta}>9 phases, 18 lessons and 3 full projects. No sign-up.</p>
           </div>
-        </section>
+          <div className={styles.heroFigure}>
+            <ReviewedPrompt />
+          </div>
+        </header>
 
-        {/* 9-Phase Learning Journey */}
-        <section className={styles.section}>
-          <div className="container">
-            <div className={styles.sectionHead}>
-              <div className={styles.sectionEyebrow}>Structured Curriculum</div>
-              <h2 className={styles.sectionTitle}>The 9-Phase Learning Journey</h2>
-              <p className={styles.sectionDesc}>
-                Follow the complete lifecycle used by software engineers—from validating a problem
-                on paper to verifying a live HTTPS deployment.
-              </p>
-            </div>
+        <section className={styles.section} aria-labelledby="contents">
+          <div className={styles.sectionHead}>
+            <h2 id="contents" className={styles.sectionTitle}>Contents</h2>
+            <p className={styles.sectionLead}>
+              Nine phases, in the order engineers actually build things: from a problem on paper to
+              a live app you have tested yourself.
+            </p>
+          </div>
 
-            <div className={styles.phaseGrid}>
-              {PHASES.map((item) => (
-                <article key={item.phase} className={`${styles.phaseCard} ${item.stageClass}`}>
-                  <div>
-                    <div className={styles.phaseTop}>
-                      <span className={styles.phaseBadge}>{item.phase}</span>
-                      <span className={styles.stageTag}>{item.stage}</span>
+          {PARTS.map((part) => (
+            <div key={part.name} className={styles.part}>
+              <h3 className={styles.partName}>{part.name}</h3>
+              <ol className={styles.phases}>
+                {part.phases.map((phase) => (
+                  <li key={phase.num} className={styles.phase}>
+                    <span className={styles.phaseNum} aria-hidden="true">{phase.num}</span>
+                    <div className={styles.phaseMain}>
+                      <h4 className={styles.phaseTitle}>
+                        <Link to={phase.lessons[0].to}>
+                          <span className={styles.srOnly}>Phase {phase.num}: </span>
+                          {phase.title}
+                        </Link>
+                      </h4>
+                      <p className={styles.phaseSummary}>{phase.summary}</p>
                     </div>
-                    <h3 className={styles.phaseTitle}>{item.title}</h3>
-                    <p className={styles.phaseSummary}>{item.summary}</p>
-                  </div>
-                  <div className={styles.phaseLinks}>
-                    {item.links.map((lnk) => (
-                      <Link key={lnk.to} to={lnk.to} className={styles.phaseLink}>
-                        {lnk.label} →
-                      </Link>
-                    ))}
-                  </div>
-                </article>
-              ))}
+                    <ul className={styles.lessons}>
+                      {phase.lessons.map((lesson, i) => (
+                        <li key={lesson.to}>
+                          <Link to={lesson.to}>
+                            <span className={styles.lessonNum}>{phase.num}.{i + 1}</span>
+                            {lesson.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                ))}
+              </ol>
             </div>
-          </div>
+          ))}
         </section>
 
-        {/* Interactive Operating Model Preview */}
-        <section className={styles.sectionAlt}>
-          <div className="container">
-            <div className={styles.sectionHead}>
-              <div className={styles.sectionEyebrow}>Core Operating Model</div>
-              <h2 className={styles.sectionTitle}>How You Direct AI Coding Agents</h2>
-              <p className={styles.sectionDesc}>
-                AI is your implementation assistant; you remain the product owner and engineering
-                decision-maker. Every feature follows the same disciplined loop.
-              </p>
-            </div>
-
-            <div className={styles.workflowBox}>
-              <Tabs>
-                <TabItem value="plan" label="1. Plan Before Coding" default>
-                  <p>
-                    Store your product scope and architecture in plain Markdown docs inside{' '}
-                    <code>docs/</code> so any AI assistant shares the exact same source of truth—no
-                    vendor lock-in.
-                  </p>
-                  <CodeBlock language="markdown" title="docs/prd.md (Excerpt)">
-{`### Story 1: Private Account & Data Isolation
-As a registered user, I want to log into my vault so only I can view or edit my saved links.
-- [ ] Unauthenticated requests to /api/bookmarks return 401 Unauthorized
-- [ ] User B cannot read or delete User A's bookmark even by guessing its ID`}
-                  </CodeBlock>
-                </TabItem>
-                <TabItem value="direct" label="2. Direct AI With Context">
-                  <p>
-                    Never ask an agent to &ldquo;build everything.&rdquo; Require it to inspect
-                    existing files first, propose a scoped plan, and wait for your approval before
-                    modifying code.
-                  </p>
-                  <CodeBlock language="text" title="Inspect-Before-Edit Prompt">
-{`Context: Working on Task 2.1 from docs/development-plan.md.
-Read docs/prd.md and docs/architecture.md first.
-
-Objective: Inspect src/ and propose an implementation plan for ONLY this task.
-Boundaries: Do NOT edit files yet. Do NOT touch unrelated styling or modules.
-Expected Output: Files to modify, edge cases handled, and verification steps.`}
-                  </CodeBlock>
-                </TabItem>
-                <TabItem value="verify" label="3. Verify Before Shipping">
-                  <p>
-                    Never take an agent&apos;s word that something works. Inspect the diff, check
-                    server-side authorization, run automated tests, and test live flows yourself.
-                  </p>
-                  <CodeBlock language="bash" title="Verify Diff & Run Tests">
-{`git status && git diff
-npm test
-# Confirm every assertion ran and passed before opening your Pull Request`}
-                  </CodeBlock>
-                </TabItem>
-              </Tabs>
-            </div>
+        <section className={styles.section} aria-labelledby="loop">
+          <div className={styles.sectionHead}>
+            <h2 id="loop" className={styles.sectionTitle}>The loop behind every feature</h2>
+            <p className={styles.sectionLead}>
+              The AI writes the code. You stay the one who decides what gets built and whether it
+              works. Each feature goes round the same three steps.
+            </p>
           </div>
+          <ol className={styles.loop}>
+            {LOOP.map((step, i) => (
+              <li key={step.title} className={styles.loopStep}>
+                <span className={styles.loopNum}>{i + 1}</span>
+                <h3 className={styles.loopTitle}>{step.title}</h3>
+                <p className={styles.loopBody}>{step.body}</p>
+                <CodeBlock language={step.language} title={step.file}>
+                  {step.code}
+                </CodeBlock>
+              </li>
+            ))}
+          </ol>
         </section>
 
-        {/* What You Will Learn */}
-        <section className={styles.section}>
-          <div className="container">
-            <div className={styles.sectionHead}>
-              <div className={styles.sectionEyebrow}>Core Capabilities</div>
-              <h2 className={styles.sectionTitle}>What You Will Learn</h2>
-              <p className={styles.sectionDesc}>
-                Practical engineering judgment across every stage of building modern software—no
-                prior programming background required.
-              </p>
-            </div>
-
-            <div className={styles.capGrid}>
-              {CAPABILITIES.map((cap) => {
-                const Icon = cap.icon;
-                return (
-                  <div key={cap.title} className={styles.capCard}>
-                    <div className={styles.capIcon}>
-                      <Icon size={20} />
-                    </div>
-                    <h3>{cap.title}</h3>
-                    <p>{cap.desc}</p>
-                  </div>
-                );
-              })}
-            </div>
+        <section className={styles.section} aria-labelledby="appendix">
+          <div className={styles.sectionHead}>
+            <h2 id="appendix" className={styles.sectionTitle}>Also in the handbook</h2>
+            <p className={styles.sectionLead}>Tools you can reuse on any project, linked from the lessons that need them.</p>
           </div>
-        </section>
-
-        {/* Practical Resources */}
-        <section className={styles.sectionAlt}>
-          <div className="container">
-            <div className={styles.sectionHead}>
-              <div className={styles.sectionEyebrow}>Builder Toolkit</div>
-              <h2 className={styles.sectionTitle}>Practical Resources Ready to Reuse</h2>
-              <p className={styles.sectionDesc}>
-                Every lesson connects directly to reusable prompts, Markdown templates, guided
-                projects, and plain-English references.
-              </p>
-            </div>
-
-            <div className={styles.resourceGrid}>
-              {RESOURCES.map((res) => {
-                const Icon = res.icon;
-                return (
-                  <Link key={res.title} to={res.to} className={styles.resourceCard}>
-                    <div>
-                      <div className={styles.capIcon}>
-                        <Icon size={20} />
-                      </div>
-                      <h3>{res.title}</h3>
-                      <p>{res.desc}</p>
-                    </div>
-                    <span className={styles.resourceAction}>{res.action}</span>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
-        {/* Final CTA */}
-        <section className={styles.section}>
-          <div className="container">
-            <div className={styles.ctaBanner}>
-              <h2>Ready to go beyond vibe coding?</h2>
-              <p>
-                Start with the beginner orientation, pick an AI coding setup without vendor lock-in,
-                and build your first real product step by step.
-              </p>
-              <div className={styles.ctaActions}>
-                <Link className={styles.primaryBtn} to="/docs/START-HERE">
-                  Start learning now <ArrowRight size={17} />
+          <ul className={styles.appendix}>
+            {APPENDIX.map((item) => (
+              <li key={item.to}>
+                <Link to={item.to} className={styles.appendixRow}>
+                  <span className={styles.appendixTitle}>{item.title}</span>
+                  <span className={styles.appendixDesc}>{item.desc}</span>
                 </Link>
-                <Link className={styles.ctaSecondary} to="/docs/practical-projects">
-                  Walk through the 3 projects
-                </Link>
-                <a
-                  className={styles.ctaSecondary}
-                  href="https://github.com/syedanasquadri/Beyond-Vibe-Coding"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Star size={16} className={styles.starIcon} /> Star on GitHub
-                </a>
-              </div>
-            </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className={styles.closing}>
+          <h2 className={styles.closingTitle}>Begin with Start Here.</h2>
+          <p className={styles.closingLead}>
+            It&apos;s a five-minute read. You&apos;ll pick an AI coding setup and see the path ahead
+            before you write any code.
+          </p>
+          <div className={styles.actions}>
+            <Link className={styles.btnPrimary} to="/docs/START-HERE">
+              Open Start Here
+            </Link>
+            <a className={styles.btnQuiet} href={REPO_URL} target="_blank" rel="noopener noreferrer">
+              Star it on GitHub
+            </a>
           </div>
         </section>
       </main>

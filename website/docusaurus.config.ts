@@ -22,12 +22,7 @@ const config: Config = {
     locales: ['en'],
   },
 
-  stylesheets: [
-    {
-      href: 'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap',
-      type: 'text/css',
-    },
-  ],
+  clientModules: ['./src/clientModules/fonts.ts'],
 
   markdown: {
     format: 'detect',
@@ -89,7 +84,7 @@ const config: Config = {
   themeConfig: {
     image: 'img/hero-banner.png',
     colorMode: {
-      defaultMode: 'dark',
+      defaultMode: 'light',
       disableSwitch: false,
       respectPrefersColorScheme: true,
     },
@@ -139,13 +134,13 @@ const config: Config = {
         },
         {
           href: 'https://github.com/syedanasquadri/Beyond-Vibe-Coding',
-          label: '★ Star on GitHub',
+          label: 'GitHub',
           position: 'right',
         },
       ],
     },
     footer: {
-      style: 'dark',
+      style: 'light',
       links: [
         {
           title: 'Learning Path',
@@ -176,11 +171,11 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Beyond Vibe Coding · From prompting AI to building real products.`,
+      copyright: `Beyond Vibe Coding. Free and open source under the MIT licence.`,
     },
     prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.oneDark,
+      theme: prismThemes.oneLight,
+      darkTheme: prismThemes.nightOwl,
       additionalLanguages: ['bash', 'json', 'sql', 'python', 'typescript'],
     },
     mermaid: {
