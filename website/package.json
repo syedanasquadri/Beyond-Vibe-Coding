@@ -17,6 +17,9 @@
     "@docusaurus/preset-classic": "^3.10.2",
     "@docusaurus/theme-mermaid": "^3.10.2",
     "@easyops-cn/docusaurus-search-local": "^0.55.3",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/literata": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.511.0",
     "react": "^19.0.0",
@@ -47,4 +50,3 @@
     "node": ">=20.0"
   }
 }
-

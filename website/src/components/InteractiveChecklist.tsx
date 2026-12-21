@@ -34,20 +34,20 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Read the Handbook Overview and Start Here orientation',
         docId: 'START-HERE',
         to: '/docs/START-HERE',
-        linkLabel: 'Open Start Here →',
+        linkLabel: 'Open Start Here',
       },
       {
         id: 'pre-read-agents',
         label: 'Read Choosing & Using AI Coding Agents and pick your starting setup',
         docId: 'AI-CODING-AGENTS',
         to: '/docs/AI-CODING-AGENTS',
-        linkLabel: 'Open Guide →',
+        linkLabel: 'Open Guide',
       },
       {
         id: 'pre-pick-idea',
         label: 'Pick a small real-world project idea (or choose one from Practical Projects)',
         to: '/docs/practical-projects',
-        linkLabel: 'View Projects →',
+        linkLabel: 'View Projects',
       },
     ],
   },
@@ -59,7 +59,7 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 1.1: Identifying Problems, Users, and Problem Statements',
         docId: 'curriculum/idea-and-product-thinking/problem-and-users',
         to: '/docs/curriculum/idea-and-product-thinking/problem-and-users',
-        linkLabel: 'Lesson 1.1 →',
+        linkLabel: 'Lesson 1.1',
       },
       {
         id: 'p1-problem-stmt',
@@ -70,7 +70,7 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 1.2: Brainstorming Solutions, Challenging AI, and Defining the MVP',
         docId: 'curriculum/idea-and-product-thinking/brainstorming-and-mvp',
         to: '/docs/curriculum/idea-and-product-thinking/brainstorming-and-mvp',
-        linkLabel: 'Lesson 1.2 →',
+        linkLabel: 'Lesson 1.2',
       },
       {
         id: 'p1-mvp-scope',
@@ -86,20 +86,20 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 2.1: Requirements, User Stories, and Acceptance Criteria',
         docId: 'curriculum/requirements-and-planning/requirements-and-user-stories',
         to: '/docs/curriculum/requirements-and-planning/requirements-and-user-stories',
-        linkLabel: 'Lesson 2.1 →',
+        linkLabel: 'Lesson 2.1',
       },
       {
         id: 'p2-prd',
         label: 'Created a filled-in PRD using the PRD Template',
         to: '/docs/templates/prd-template',
-        linkLabel: 'PRD Template →',
+        linkLabel: 'PRD Template',
       },
       {
         id: 'p2-2',
         label: 'Completed Lesson 2.2: Development Plan and Task Breakdown',
         docId: 'curriculum/requirements-and-planning/development-plan-and-task-breakdown',
         to: '/docs/curriculum/requirements-and-planning/development-plan-and-task-breakdown',
-        linkLabel: 'Lesson 2.2 →',
+        linkLabel: 'Lesson 2.2',
       },
       {
         id: 'p2-tasks',
@@ -115,7 +115,7 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 3.1: User Journeys, Screen Inventory, and Wireframes',
         docId: 'curriculum/ui-ux-and-design/user-journeys-and-wireframes',
         to: '/docs/curriculum/ui-ux-and-design/user-journeys-and-wireframes',
-        linkLabel: 'Lesson 3.1 →',
+        linkLabel: 'Lesson 3.1',
       },
       {
         id: 'p3-wireframes',
@@ -126,7 +126,7 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 3.2: Design Direction, AI Design Tools, and Avoiding Generic UI',
         docId: 'curriculum/ui-ux-and-design/design-direction-and-ai-design',
         to: '/docs/curriculum/ui-ux-and-design/design-direction-and-ai-design',
-        linkLabel: 'Lesson 3.2 →',
+        linkLabel: 'Lesson 3.2',
       },
       {
         id: 'p3-direction',
@@ -142,20 +142,20 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 4.1: How Apps Work and Selecting a Tech Stack',
         docId: 'curriculum/system-design-and-architecture/how-apps-work-and-tech-stack',
         to: '/docs/curriculum/system-design-and-architecture/how-apps-work-and-tech-stack',
-        linkLabel: 'Lesson 4.1 →',
+        linkLabel: 'Lesson 4.1',
       },
       {
         id: 'p4-2',
         label: 'Completed Lesson 4.2: Project Structure, Auth Basics, and Technical Decisions',
         docId: 'curriculum/system-design-and-architecture/project-structure-auth-and-adrs',
         to: '/docs/curriculum/system-design-and-architecture/project-structure-auth-and-adrs',
-        linkLabel: 'Lesson 4.2 →',
+        linkLabel: 'Lesson 4.2',
       },
       {
         id: 'p4-arch',
         label: 'Written an initial Architecture Doc using the Architecture Doc Template',
         to: '/docs/templates/architecture-doc-template',
-        linkLabel: 'Arch Template →',
+        linkLabel: 'Arch Template',
       },
     ],
   },
@@ -167,21 +167,21 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 5.1: Dev Environment, Terminal, Packages, and Env Variables',
         docId: 'curriculum/project-setup/dev-environment-terminal-and-packages',
         to: '/docs/curriculum/project-setup/dev-environment-terminal-and-packages',
-        linkLabel: 'Lesson 5.1 →',
+        linkLabel: 'Lesson 5.1',
       },
       {
         id: 'p5-2',
         label: 'Completed Lesson 5.2: Git, GitHub, and Creating Your Project',
         docId: 'curriculum/project-setup/git-github-and-creating-the-project',
         to: '/docs/curriculum/project-setup/git-github-and-creating-the-project',
-        linkLabel: 'Lesson 5.2 →',
+        linkLabel: 'Lesson 5.2',
       },
       {
         id: 'p5-3',
         label: 'Completed Lesson 5.3: Setting Up Your Database',
         docId: 'curriculum/project-setup/setting-up-your-database',
         to: '/docs/curriculum/project-setup/setting-up-your-database',
-        linkLabel: 'Lesson 5.3 →',
+        linkLabel: 'Lesson 5.3',
       },
       {
         id: 'p5-verify',
@@ -197,14 +197,14 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 6.1: Communicating with Coding Agents — Inspect, Plan, and Scope',
         docId: 'curriculum/ai-assisted-implementation/inspect-plan-and-scope',
         to: '/docs/curriculum/ai-assisted-implementation/inspect-plan-and-scope',
-        linkLabel: 'Lesson 6.1 →',
+        linkLabel: 'Lesson 6.1',
       },
       {
         id: 'p6-2',
         label: 'Completed Lesson 6.2: Building One Feature at a Time and Reviewing Code',
         docId: 'curriculum/ai-assisted-implementation/vertical-slices-and-code-review',
         to: '/docs/curriculum/ai-assisted-implementation/vertical-slices-and-code-review',
-        linkLabel: 'Lesson 6.2 →',
+        linkLabel: 'Lesson 6.2',
       },
       {
         id: 'p6-slice',
@@ -220,20 +220,20 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 7.1: Errors, Logs, Reproduction, and Root-Cause Debugging',
         docId: 'curriculum/debugging-and-quality/errors-logs-and-root-cause-debugging',
         to: '/docs/curriculum/debugging-and-quality/errors-logs-and-root-cause-debugging',
-        linkLabel: 'Lesson 7.1 →',
+        linkLabel: 'Lesson 7.1',
       },
       {
         id: 'p7-2',
         label: 'Completed Lesson 7.2: Code Reviews, Testing, and Security Basics',
         docId: 'curriculum/debugging-and-quality/testing-code-review-and-security-basics',
         to: '/docs/curriculum/debugging-and-quality/testing-code-review-and-security-basics',
-        linkLabel: 'Lesson 7.2 →',
+        linkLabel: 'Lesson 7.2',
       },
       {
         id: 'p7-testplan',
         label: 'Created and executed a test plan using the Test Plan Template',
         to: '/docs/templates/test-plan-template',
-        linkLabel: 'Test Template →',
+        linkLabel: 'Test Template',
       },
     ],
   },
@@ -245,7 +245,7 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 8.1: Branches, Meaningful Commits, and Pull Requests',
         docId: 'curriculum/git-and-collaboration/branches-commits-and-pull-requests',
         to: '/docs/curriculum/git-and-collaboration/branches-commits-and-pull-requests',
-        linkLabel: 'Lesson 8.1 →',
+        linkLabel: 'Lesson 8.1',
       },
       {
         id: 'p8-pr',
@@ -261,14 +261,14 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Completed Lesson 9.1: Production Environments, Databases, and Deploying',
         docId: 'curriculum/deployment/production-environments-and-deploying',
         to: '/docs/curriculum/deployment/production-environments-and-deploying',
-        linkLabel: 'Lesson 9.1 →',
+        linkLabel: 'Lesson 9.1',
       },
       {
         id: 'p9-2',
         label: 'Completed Lesson 9.2: Verifying Deployed Applications and Basic Maintenance',
         docId: 'curriculum/deployment/verifying-and-maintaining-live-apps',
         to: '/docs/curriculum/deployment/verifying-and-maintaining-live-apps',
-        linkLabel: 'Lesson 9.2 →',
+        linkLabel: 'Lesson 9.2',
       },
       {
         id: 'p9-smoke',
@@ -284,21 +284,21 @@ const SECTIONS: ChecklistSection[] = [
         label: 'Walked through Project 1: Daily Focus & Habit Tracker',
         docId: 'practical-projects/habit-and-focus-tracker',
         to: '/docs/practical-projects/habit-and-focus-tracker',
-        linkLabel: 'Project 1 →',
+        linkLabel: 'Project 1',
       },
       {
         id: 'proj-2',
         label: 'Walked through Project 2: Personal Bookmark & Reading Vault',
         docId: 'practical-projects/bookmark-and-reading-vault',
         to: '/docs/practical-projects/bookmark-and-reading-vault',
-        linkLabel: 'Project 2 →',
+        linkLabel: 'Project 2',
       },
       {
         id: 'proj-3',
         label: 'Walked through Project 3: RoomPulse — Real-Time Group Chat',
         docId: 'practical-projects/realtime-group-chat',
         to: '/docs/practical-projects/realtime-group-chat',
-        linkLabel: 'Project 3 →',
+        linkLabel: 'Project 3',
       },
       {
         id: 'proj-own',
@@ -463,7 +463,7 @@ export default function InteractiveChecklist(): React.ReactElement {
                     </label>
                     {item.to && (
                       <Link to={item.to} className={styles.itemLink}>
-                        {item.linkLabel || 'Open →'}
+                        {item.linkLabel || 'Open'}
                       </Link>
                     )}
                   </li>

@@ -11,7 +11,7 @@
 
 .progressFill {
   height: 100%;
-  background: #c5a03f;
+  background: var(--bvc-red);
   transition: width 100ms ease-out;
 }
 
@@ -23,10 +23,10 @@
   flex-wrap: wrap;
   padding: 0.65rem 1rem;
   margin-bottom: 1.5rem;
-  border-radius: 8px;
+  border-radius: 4px;
   border: 1px solid var(--bvc-border-subtle);
   background: var(--bvc-card-bg);
-  font-family: var(--ifm-font-family-monospace);
+  font-family: var(--ifm-heading-font-family);
   font-size: 0.82rem;
 }
 
@@ -44,7 +44,7 @@
   border: 1px solid var(--bvc-border-subtle);
   background: var(--ifm-background-color);
   color: var(--ifm-font-color-base);
-  font-family: var(--ifm-font-family-monospace);
+  font-family: var(--ifm-heading-font-family);
   font-size: 0.78rem;
   font-weight: 700;
   cursor: pointer;
@@ -52,15 +52,15 @@
 }
 
 .completeBtn:hover {
-  border-color: #b89635;
+  border-color: var(--bvc-green);
 }
 
 .completeBtnDone {
-  border-color: #b89635;
+  border-color: var(--bvc-green);
   background: var(--bvc-yellow-tint);
   color: var(--bvc-yellow-deep);
 }
 
 [data-theme='dark'] .completeBtnDone {
-  color: #d6b24c;
+  color: var(--bvc-green);
 }
