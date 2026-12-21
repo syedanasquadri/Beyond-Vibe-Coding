@@ -82,7 +82,7 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: 'img/hero-banner.png',
+    image: 'img/social-card.png',
     colorMode: {
       defaultMode: 'light',
       disableSwitch: false,
