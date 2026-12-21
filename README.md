@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.png" alt="Beyond Vibe Coding — From prompting AI to building real products." width="100%" />
+<img src="./assets/hero-banner.png" alt="Beyond Vibe Coding: stop prompting, start building. A vague prompt is crossed out in a code review and rewritten as one small, testable task." width="100%" />
 
 <br />
 
@@ -9,19 +9,22 @@
 ### *From prompting AI to building real products.*
 
 <p>
-  <a href="#the-9-phase-engineering-roadmap"><img src="https://img.shields.io/badge/Curriculum-9%20Phases%20%C2%B7%2018%20Lessons-C5A03F?style=for-the-badge" alt="9 Phases, 18 Lessons" /></a>
-  <a href="./practical-projects/README.md"><img src="https://img.shields.io/badge/Projects-3%20Walkthroughs-18181B?style=for-the-badge" alt="3 Project Walkthroughs" /></a>
-  <a href="./START-HERE.md"><img src="https://img.shields.io/badge/Level-Complete%20Beginner-111111?style=for-the-badge" alt="Complete Beginner" /></a>
-  <a href="./AI-CODING-AGENTS.md"><img src="https://img.shields.io/badge/AI%20Agents-Vendor%20Neutral-C5A03F?style=for-the-badge" alt="Vendor Neutral" /></a>
-  <a href="https://github.com/syedanasquadri/Beyond-Vibe-Coding"><img src="https://img.shields.io/github/stars/syedanasquadri/Beyond-Vibe-Coding?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=C5A03F&labelColor=111111" alt="Star on GitHub" /></a>
+  <a href="https://syedanasquadri.github.io/Beyond-Vibe-Coding/"><img src="https://img.shields.io/badge/Read%20it%20online-14213D?style=flat-square" alt="Read it online" /></a>
+  <a href="#the-9-phase-engineering-roadmap"><img src="https://img.shields.io/badge/curriculum-9%20phases%2C%2018%20lessons-14213D?style=flat-square" alt="9 phases, 18 lessons" /></a>
+  <a href="./practical-projects/README.md"><img src="https://img.shields.io/badge/projects-3%20walkthroughs-1F7A4D?style=flat-square" alt="3 project walkthroughs" /></a>
+  <a href="./START-HERE.md"><img src="https://img.shields.io/badge/level-complete%20beginner-1F7A4D?style=flat-square" alt="Complete beginner" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/licence-MIT-525C6B?style=flat-square" alt="MIT licence" /></a>
+  <a href="https://github.com/syedanasquadri/Beyond-Vibe-Coding"><img src="https://img.shields.io/github/stars/syedanasquadri/Beyond-Vibe-Coding?style=flat-square&logo=github&label=stars&color=C8302C" alt="GitHub stars" /></a>
 </p>
 
-**Beyond Vibe Coding** is a free, self-paced developer handbook that teaches beginners how to turn real ideas into working, tested, and deployed software using AI coding agents—while thinking and working like an actual software engineer.
+**Beyond Vibe Coding** is a free, self-paced handbook that teaches beginners to turn real ideas into working, tested and deployed software with AI coding agents, while thinking and working like a software engineer.
+
+**[Read it as a website](https://syedanasquadri.github.io/Beyond-Vibe-Coding/)** with search, dark mode and a progress tracker, or read the Markdown files right here on GitHub.
+
+[Start here](./START-HERE.md) &nbsp;|&nbsp; [Curriculum](./curriculum/README.md) &nbsp;|&nbsp; [Prompts](./prompts/README.md) &nbsp;|&nbsp; [Practical projects](./practical-projects/README.md)
 
 > [!TIP]
-> Finding this handbook helpful? Click **★ Star** at the top-right of [this repository](https://github.com/syedanasquadri/Beyond-Vibe-Coding) to save it to your GitHub library and support future updates.
-
-[Get Started →](./START-HERE.md) · [Explore the Curriculum](./curriculum/README.md) · [Browse Prompts](./prompts/README.md) · [Practical Projects](./practical-projects/README.md)
+> Finding this handbook useful? Star [the repository](https://github.com/syedanasquadri/Beyond-Vibe-Coding) to save it and to help other learners find it.
 
 </div>
 
@@ -36,12 +39,12 @@ New to GitHub, terminals, or building software with AI? Start here—you do **no
     <td width="50%" valign="top">
       <h3>1. Read the Beginner Orientation</h3>
       <p>Learn how this handbook works, how to avoid getting stuck in endless tutorial loops, and how to use screenshots and AI breakdowns to unblock yourself fast.</p>
-      <p><a href="./START-HERE.md"><strong>Open START-HERE.md →</strong></a></p>
+      <p><a href="./START-HERE.md"><strong>Open START-HERE.md</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>2. Pick Your AI Tooling Setup</h3>
       <p>Understand the differences between chat assistants, AI IDEs, and terminal coding agents—and learn how to keep your project portable without vendor lock-in.</p>
-      <p><a href="./AI-CODING-AGENTS.md"><strong>Read AI-CODING-AGENTS.md →</strong></a></p>
+      <p><a href="./AI-CODING-AGENTS.md"><strong>Read AI-CODING-AGENTS.md</strong></a></p>
     </td>
   </tr>
 </table>
@@ -93,47 +96,45 @@ Throughout every lesson, you will practice six core habits:
 
 ```mermaid
 flowchart TB
-    subgraph S1["Stage 1 · Discover & Design"]
+    subgraph S1["Stage 1: Discover & Design"]
         direction LR
         P1["1. Idea & Product Thinking"] --> P2["2. Requirements & Planning"] --> P3["3. UI/UX & Design"]
     end
 
-    subgraph S2["Stage 2 · Architect & Build"]
+    subgraph S2["Stage 2: Architect & Build"]
         direction LR
         P4["4. System Architecture"] --> P5["5. Project Setup & DB"] --> P6["6. AI Implementation"]
     end
 
-    subgraph S3["Stage 3 · Verify & Ship"]
+    subgraph S3["Stage 3: Verify & Ship"]
         direction LR
         P7["7. Debugging & Quality"] --> P8["8. Git & Collaboration"] --> P9["9. Production Deployment"]
     end
 
     S1 --> S2 --> S3
 
-    classDef stageNode fill:#141416,stroke:#C5A03F,stroke-width:2px,color:#FAFAFA
-    classDef midNode fill:#141416,stroke:#FFFFFF,stroke-width:2px,color:#FAFAFA
+    classDef phase fill:#FBFCFA,stroke:#14213D,stroke-width:1.5px,color:#14213D
 
-    class P1,P2,P3,P7,P8,P9 stageNode
-    class P4,P5,P6 midNode
+    class P1,P2,P3,P4,P5,P6,P7,P8,P9 phase
 
-    style S1 fill:#09090B,stroke:#C5A03F,stroke-width:1.5px,color:#C5A03F
-    style S2 fill:#09090B,stroke:#52525B,stroke-width:1.5px,color:#FAFAFA
-    style S3 fill:#09090B,stroke:#C5A03F,stroke-width:1.5px,color:#C5A03F
+    style S1 fill:#F3F5F2,stroke:#CFD5D3,stroke-width:1px,color:#14213D
+    style S2 fill:#F3F5F2,stroke:#CFD5D3,stroke-width:1px,color:#14213D
+    style S3 fill:#F3F5F2,stroke:#CFD5D3,stroke-width:1px,color:#14213D
 ```
 
 ### Curriculum Phase Navigator
 
 | Stage | Phase | Focus & Core Skills | Lessons |
 | :--- | :---: | :--- | :--- |
-| **Discover & Design** | **01** | **Idea & Product Thinking** — Problems, users, challenging AI, MVP scope | [1.1 Problems & Users](./curriculum/01-idea-and-product-thinking/01-problem-and-users.md) · [1.2 Brainstorming & MVP](./curriculum/01-idea-and-product-thinking/02-brainstorming-and-mvp.md) |
-| **Discover & Design** | **02** | **Requirements & Planning** — User stories, acceptance criteria, task breakdown | [2.1 Requirements & Stories](./curriculum/02-requirements-and-planning/01-requirements-and-user-stories.md) · [2.2 Development Plan](./curriculum/02-requirements-and-planning/02-development-plan-and-task-breakdown.md) |
-| **Discover & Design** | **03** | **UI/UX & Design** — User journeys, wireframes, avoiding generic AI UI | [3.1 Journeys & Wireframes](./curriculum/03-ui-ux-and-design/01-user-journeys-and-wireframes.md) · [3.2 Design Direction](./curriculum/03-ui-ux-and-design/02-design-direction-and-ai-design.md) |
-| **Architect & Build** | **04** | **System Design & Architecture** — Tech stacks, folders, auth vs. authorization | [4.1 Apps & Tech Stacks](./curriculum/04-system-design-and-architecture/01-how-apps-work-and-tech-stack.md) · [4.2 Structure, Auth & ADRs](./curriculum/04-system-design-and-architecture/02-project-structure-auth-and-adrs.md) |
-| **Architect & Build** | **05** | **Project Setup** — Terminal, packages, `.env`, Git/GitHub, SQLite & Postgres | [5.1 Env & Packages](./curriculum/05-project-setup/01-dev-environment-terminal-and-packages.md) · [5.2 Git & Project Init](./curriculum/05-project-setup/02-git-github-and-creating-the-project.md) · [5.3 Database Setup](./curriculum/05-project-setup/03-setting-up-your-database.md) |
-| **Architect & Build** | **06** | **AI-Assisted Implementation** — Inspect first, vertical slices, code review | [6.1 Inspect, Plan & Scope](./curriculum/06-ai-assisted-implementation/01-inspect-plan-and-scope.md) · [6.2 Vertical Slices & Review](./curriculum/06-ai-assisted-implementation/02-vertical-slices-and-code-review.md) |
-| **Verify & Ship** | **07** | **Debugging & Quality** — Stack traces, logs, root cause, tests & security | [7.1 Root-Cause Debugging](./curriculum/07-debugging-and-quality/01-errors-logs-and-root-cause-debugging.md) · [7.2 Testing & Security](./curriculum/07-debugging-and-quality/02-testing-code-review-and-security-basics.md) |
+| **Discover & Design** | **01** | **Idea & Product Thinking** — Problems, users, challenging AI, MVP scope | [1.1 Problems & Users](./curriculum/01-idea-and-product-thinking/01-problem-and-users.md)<br>[1.2 Brainstorming & MVP](./curriculum/01-idea-and-product-thinking/02-brainstorming-and-mvp.md) |
+| **Discover & Design** | **02** | **Requirements & Planning** — User stories, acceptance criteria, task breakdown | [2.1 Requirements & Stories](./curriculum/02-requirements-and-planning/01-requirements-and-user-stories.md)<br>[2.2 Development Plan](./curriculum/02-requirements-and-planning/02-development-plan-and-task-breakdown.md) |
+| **Discover & Design** | **03** | **UI/UX & Design** — User journeys, wireframes, avoiding generic AI UI | [3.1 Journeys & Wireframes](./curriculum/03-ui-ux-and-design/01-user-journeys-and-wireframes.md)<br>[3.2 Design Direction](./curriculum/03-ui-ux-and-design/02-design-direction-and-ai-design.md) |
+| **Architect & Build** | **04** | **System Design & Architecture** — Tech stacks, folders, auth vs. authorization | [4.1 Apps & Tech Stacks](./curriculum/04-system-design-and-architecture/01-how-apps-work-and-tech-stack.md)<br>[4.2 Structure, Auth & ADRs](./curriculum/04-system-design-and-architecture/02-project-structure-auth-and-adrs.md) |
+| **Architect & Build** | **05** | **Project Setup** — Terminal, packages, `.env`, Git/GitHub, SQLite & Postgres | [5.1 Env & Packages](./curriculum/05-project-setup/01-dev-environment-terminal-and-packages.md)<br>[5.2 Git & Project Init](./curriculum/05-project-setup/02-git-github-and-creating-the-project.md)<br>[5.3 Database Setup](./curriculum/05-project-setup/03-setting-up-your-database.md) |
+| **Architect & Build** | **06** | **AI-Assisted Implementation** — Inspect first, vertical slices, code review | [6.1 Inspect, Plan & Scope](./curriculum/06-ai-assisted-implementation/01-inspect-plan-and-scope.md)<br>[6.2 Vertical Slices & Review](./curriculum/06-ai-assisted-implementation/02-vertical-slices-and-code-review.md) |
+| **Verify & Ship** | **07** | **Debugging & Quality** — Stack traces, logs, root cause, tests & security | [7.1 Root-Cause Debugging](./curriculum/07-debugging-and-quality/01-errors-logs-and-root-cause-debugging.md)<br>[7.2 Testing & Security](./curriculum/07-debugging-and-quality/02-testing-code-review-and-security-basics.md) |
 | **Verify & Ship** | **08** | **Git & Collaboration** — Feature branches, meaningful commits, small PRs | [8.1 Branches, Commits & PRs](./curriculum/08-git-and-collaboration/01-branches-commits-and-pull-requests.md) |
-| **Verify & Ship** | **09** | **Deployment** — Production DBs, env vars, live verification & maintenance | [9.1 Production & Deploying](./curriculum/09-deployment/01-production-environments-and-deploying.md) · [9.2 Live Smoke Tests](./curriculum/09-deployment/02-verifying-and-maintaining-live-apps.md) |
+| **Verify & Ship** | **09** | **Deployment** — Production DBs, env vars, live verification & maintenance | [9.1 Production & Deploying](./curriculum/09-deployment/01-production-environments-and-deploying.md)<br>[9.2 Live Smoke Tests](./curriculum/09-deployment/02-verifying-and-maintaining-live-apps.md) |
 
 ---
 
@@ -146,17 +147,17 @@ Beyond the 18 lessons, this handbook includes reusable engineering tools you cop
     <td width="33%" valign="top">
       <h3>Contextual Prompts</h3>
       <p>19 structured prompts across all 9 phases—enforcing context, boundaries, inspect-first habits, screen breakdowns, and verification.</p>
-      <p><a href="./prompts/README.md"><strong>Open Prompt Library →</strong></a></p>
+      <p><a href="./prompts/README.md"><strong>Open the prompt library</strong></a></p>
     </td>
     <td width="33%" valign="top">
       <h3>Document Templates</h3>
       <p>Copy-ready Markdown templates for PRDs, Architecture Docs, Feature Plans, Bug Reports, and Test Plans stored right inside your repo.</p>
-      <p><a href="./templates/README.md"><strong>Browse Templates →</strong></a></p>
+      <p><a href="./templates/README.md"><strong>Browse the templates</strong></a></p>
     </td>
     <td width="33%" valign="top">
       <h3>Practical Projects</h3>
       <p>Three progressive 9-phase walkthroughs: a single-user Habit Tracker, a multi-user Bookmark Vault, and a real-time WebSocket Chat app.</p>
-      <p><a href="./practical-projects/README.md"><strong>Explore Walkthroughs →</strong></a></p>
+      <p><a href="./practical-projects/README.md"><strong>Explore the walkthroughs</strong></a></p>
     </td>
   </tr>
 </table>
@@ -179,6 +180,7 @@ Beyond the 18 lessons, this handbook includes reusable engineering tools you cop
 | **Technical Glossary** | Plain-English definitions of engineering & AI-coding terms | [GLOSSARY.md](./GLOSSARY.md) |
 | **External Resources** | Carefully selected free official docs and beginner references | [resources/README.md](./resources/README.md) |
 | **Progress Checklist** | Track your journey from Phase 1 to live deployment | [PROGRESS-CHECKLIST.md](./PROGRESS-CHECKLIST.md) |
+| **Website** | The same handbook as a searchable site, built from this repository | [website/](./website/) |
 
 </details>
 
@@ -193,3 +195,25 @@ Throughout **Beyond Vibe Coding**, you will see two clear levels of guidance:
 
 > [!TIP]
 > **Recommended Practices** are proven habits and conventions that keep projects clean and easy to maintain—such as specific folder structures, Architecture Decision Records, vertical slices, or hosting choices. Adapt recommended practices as you gain experience.
+
+---
+
+## Run the Website Locally
+
+The [website](https://syedanasquadri.github.io/Beyond-Vibe-Coding/) is built with [Docusaurus](https://docusaurus.io/) from the Markdown files in this repository. Every push to `main` deploys it to GitHub Pages.
+
+You need [Node.js](https://nodejs.org/) 20 or newer.
+
+```bash
+cd website
+npm ci
+npm start
+```
+
+This opens the site at `http://localhost:3000/Beyond-Vibe-Coding/` and reloads it as you edit. Run `npm run build` to check that the production build works.
+
+---
+
+## Licence
+
+Beyond Vibe Coding is free to read, use and share under the [MIT licence](./LICENSE).
